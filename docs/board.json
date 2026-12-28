@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-12-28",
  "stages": [
   "Registered",
   "Checks rerun",
@@ -8,6 +8,408 @@
   "Claim rule met"
  ],
  "claims": [
+  {
+   "repo": "DEBRIEF-math-abc",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-abc",
+   "label": "abc conjecture (OpenAI)",
+   "tooling": [],
+   "title": "The claimed proof of the abc conjecture released by OpenAI on 12 December 2026 as a paper and a Lean development",
+   "area": "Number theory: Diophantine problems",
+   "rests_on": "a preprint and a Lean development in a public repository",
+   "stage": 0,
+   "stage_name": "Registered",
+   "needs_next": "an independent rerun of whatever is machine-checkable",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "first_ask_what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+   "people": [],
+   "outside": [],
+   "checks": {
+    "rerun": [],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [],
+    "external": {
+     "palomar": {
+      "status": "none found",
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
+     },
+     "formal_conjectures": {
+      "main_statement": "not applicable",
+      "formal_proof_linked": null,
+      "url": null,
+      "commit": null
+     },
+     "erdosproblems": {
+      "state": "not applicable",
+      "source": null,
+      "commit": null
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": false,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://en.wikipedia.org/wiki/Abc_conjecture",
+   "source_owners": [
+    "openai"
+   ],
+   "related": [
+    {
+     "repo": "DEBRIEF-math-erdos3",
+     "label": "Erdős #3",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-navierstokes-forced",
+     "label": "Navier–Stokes blow-up, forced (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-navierstokes-forced",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-primegaps",
+     "label": "Prime gaps ≤ 186 (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-primegaps",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    }
+   ],
+   "cycles": 0,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": [
+    {
+     "label": "Erdős #3, Navier–Stokes blow-up, forced (OpenAI), Prime gaps ≤ 186 (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3",
+     "relation": "same claimant",
+     "source": "ledger",
+     "links": [
+      [
+       "Erdős #3",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3"
+      ],
+      [
+       "Navier–Stokes blow-up, forced (OpenAI)",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-navierstokes-forced"
+      ],
+      [
+       "Prime gaps ≤ 186 (OpenAI)",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-primegaps"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DEBRIEF-math-erdos1002",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1002",
+   "label": "Erdős #1002",
+   "tooling": [],
+   "title": "The claimed solutions of Erdős Problem #1002 (the limiting distribution of a normalised sawtooth sum)",
+   "area": "Analysis: Diophantine approximation",
+   "rests_on": "a manuscript by one named author with a referee report from two named readers, a second independent argument, and two Lean developments",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "first_ask_what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1002.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-03-000022",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022",
+        "title": "Erdős Problem 1002: a Cauchy limit for a sawtooth sum",
+        "repository": "ronut01/erdos1002-lean",
+        "commit": "df65b95a89f70893050d4c8eae554232af255519",
+        "published_at": "2026-12-03T08:04:53Z",
+        "authors": [
+         "Sangyoon Kwon",
+         "Ibrahim Mian",
+         "Shayaan Siddique"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-03-000022",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022",
+      "repository": "ronut01/erdos1002-lean",
+      "claimant": "Sangyoon Kwon, Ibrahim Mian, Shayaan Siddique"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022&version=1",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1002.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/1002",
+   "source_owners": [
+    "ronut01",
+    "shouqiaow"
+   ],
+   "related": [],
+   "cycles": 1,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": []
+  },
+  {
+   "repo": "DEBRIEF-math-erdos1033",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1033",
+   "label": "Erdős #1033",
+   "tooling": [],
+   "title": "The claimed negative answer to Erdős Problem #1033 (a triangle of large degree sum in a dense graph)",
+   "area": "Combinatorics: extremal graph theory",
+   "rests_on": "a construction posted on the problem's forum and written up in a note, a Lean development registered with the Palomar registry, and three further Lean developments of related bounds, all produced with AI by their own accounts",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 2,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos1033.erdos_1033 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000006"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1033.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-11-03-000006",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000006",
+        "title": "Erdős Problem 1033: a butterfly blow-up beating 2(√3 - 1)",
+        "repository": "ukniusanqian-alt/erdos654-lean",
+        "commit": "3146ec1b4c120e366c10bbb92dec8de596cd7aa1",
+        "published_at": "2026-11-03T02:13:07Z",
+        "authors": [
+         "ukniusanqian-alt"
+        ],
+        "status": "registered",
+        "pinned_here": false,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-11-28-000069",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000069",
+        "title": "Erdős Problem 1033: a 61-vertex graph showing that h(n) ≥ 3n/2 fails",
+        "repository": "8xp4jtb47i5h/erdos1033-lean",
+        "commit": "84b6097273d609e4f0494b027c95421f7f72f6f2",
+        "published_at": "2026-11-28T17:14:01Z",
+        "authors": [
+         "Alexander Wilms"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-04-000048",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000048",
+        "title": "Erdős Problem 1033: a triangle of degree sum at least 7n/5 in every graph with more than n²/4 edges (n ≥ 2000)",
+        "repository": "ukniusanqian-alt/erdos1033-lower-lean",
+        "commit": "da7e98e26f7bffa7073453535c5f9fa081cca6b3",
+        "published_at": "2026-12-04T14:26:07Z",
+        "authors": [
+         "ukniusanqian-alt"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-11-000012",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000012",
+        "title": "Erdős Problem 1033: a triangle of degree sum more than 4574n/3125 in every graph with more than n²/4 edges, for every n, and the exact value h(3682) = 5390",
+        "repository": "ukniusanqian-alt/erdos1033-k3-lean",
+        "commit": "342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b",
+        "published_at": "2026-12-14T07:53:22Z",
+        "authors": [
+         "ukniusanqian-alt"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-11-03-000006",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000006",
+      "repository": "ukniusanqian-alt/erdos654-lean",
+      "claimant": "ukniusanqian-alt"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000006",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1033.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/1033",
+   "source_owners": [
+    "8xp4jtb47i5h",
+    "ukniusanqian-alt"
+   ],
+   "related": [],
+   "cycles": 4,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": []
+  },
   {
    "repo": "DEBRIEF-math-erdos1061",
    "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1061",
@@ -106,6 +508,612 @@
    "related_display": []
   },
   {
+   "repo": "DEBRIEF-math-erdos1062",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062",
+   "label": "Erdős #1062",
+   "tooling": [],
+   "title": "The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)",
+   "area": "Number theory: divisibility in sets of integers",
+   "rests_on": "one Lean development by one named person, made with AI assistance and registered with the Palomar registry; no written paper was found",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos1062.erdos_1062.parts.ii in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000021"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1062.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-09-000021",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000021",
+        "title": "Proof of arXiv:2501.03234 Conjecture 4.4 (Theta Arithmetic Sum Growth)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T06:45:21Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000057",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000057",
+        "title": "Proof of Erdős Problem 944 (Vertex-Critical Graphs Far from Edge-Criticality)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T21:17:20Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000058",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000058",
+        "title": "Proof of Erdős Problem 911 (Size Ramsey Numbers at High Average Degree)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T21:42:27Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000059",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000059",
+        "title": "Disproof of Erdős Problem 60 (Supersaturation of 4-Cycles Above ex(n; C_4))",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T22:05:10Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000060",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000060",
+        "title": "Disproof of Erdős Problem 664 (Block Design Variant)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T22:23:47Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000061",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000061",
+        "title": "Disproof of Jaeger's Petersen Coloring Conjecture",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T22:44:45Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000062",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000062",
+        "title": "Disproof of the O(log N) Additive Complement Bound for Primes (Erdos Problem 32 Variant)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "bddfca8a6dc44a2b75f85d2d911dd6216cab6ba2",
+        "published_at": "2026-12-09T23:05:16Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000063",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000063",
+        "title": "Almost-Everywhere Pointwise Lower Bound for Lebesgue Functions (Erdos Problem 1132 Part ii)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "bddfca8a6dc44a2b75f85d2d911dd6216cab6ba2",
+        "published_at": "2026-12-09T23:23:33Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000064",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000064",
+        "title": "Affirmative Resolution of Owings's Sumset Conjecture (Erdos Problem 1199)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "fe89b6601e7a779f9a0a9832644ef2b1dbdcad17",
+        "published_at": "2026-12-09T23:43:38Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000065",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000065",
+        "title": "Proof of Green's Open Problem 55 (Diagonal Gowers-Type Inverse Theorem)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-09T23:57:15Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000001",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000001",
+        "title": "Disproof of Green's Open Problem 85 (Carbery's Rectangle Problem)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T00:14:46Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000002",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000002",
+        "title": "Proof of Erdős Problem 620 (Erdős–Rogers Function f_{3,4}(n))",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T00:39:02Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000003",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000003",
+        "title": "Existence of a Periodic Golay Pair of Length 106",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T00:57:38Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000004",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000004",
+        "title": "Proof of OEIS A180017 Conjecture (All Integers Occur Infinitely Often as s_3(n) - s_2(n))",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T01:13:28Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000005",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000005",
+        "title": "Disproof of Erdős Problem 394 (Erdős–Hall Conjecture)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T01:25:37Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000006",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000006",
+        "title": "Improved Subexponential Upper Bound for Erdős Problem 1063",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T01:41:02Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000007",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000007",
+        "title": "Erdős Problem 160 (Improved Upper Bound)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T02:05:50Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000008",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000008",
+        "title": "Proof of Erdős Problem 1183 Part (iii) (Monochromatic Union-Closed Families)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T02:20:58Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-11-000004",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000004",
+        "title": "Proof of Erdős Problem 1062 Part (ii) (Limiting Density and Irrationality of Fork-Free Sets)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "60cf10124cad22ed808ba7d20baf0d50bdfc64b1",
+        "published_at": "2026-12-11T01:25:41Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000011",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000011",
+        "title": "Erdős Problem 995 (Disproof)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T02:49:48Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000012",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000012",
+        "title": "Proof of Erdős Problem 1201 (Greatest Prime Factor of Consecutive Products)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T03:07:52Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000013",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000013",
+        "title": "Proof of Erdős Problem 1189 Part (iii) (Maximum Reciprocal Sum of Irreducible Covering Sets)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T03:23:07Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000014",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000014",
+        "title": "Disproof of the Invariant Subspace Problem on Separable Complex Hilbert Space",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T03:39:22Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000016",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000016",
+        "title": "Elliptic Curve over Q of Rank at Least 32",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T04:12:56Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-20-000060",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000060",
+        "title": "Erdős Problem 332 Variant (Sufficient Progression Conditions for Syndetic D(A))",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "65c92878f0be81f2dfb859addf1aea3edc5174ed",
+        "published_at": "2026-12-20T10:53:46Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-09-000021",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000021",
+      "repository": "miraleung/formal-conjectures-proofs",
+      "claimant": "Mira Leung"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000004&version=1",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1062.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/1062",
+   "source_owners": [
+    "miraleung"
+   ],
+   "related": [
+    {
+     "repo": "DEBRIEF-math-erdos1201",
+     "label": "Erdős #1201",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-erdos995",
+     "label": "Erdős #995",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos995",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    }
+   ],
+   "cycles": 25,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": [
+    {
+     "label": "Erdős #1201, Erdős #995",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201",
+     "relation": "same claimant",
+     "source": "ledger",
+     "links": [
+      [
+       "Erdős #1201",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201"
+      ],
+      [
+       "Erdős #995",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos995"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "repo": "DEBRIEF-math-erdos1133",
    "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1133",
    "label": "Erdős #1133",
@@ -139,9 +1147,9 @@
    "title": "The claimed solution of Erdős Problem #1133 (polynomials agreeing with bounded data at most nodes)",
    "area": "Analysis: polynomials",
    "rests_on": "a PDF write-up in a public repository; no formal deduction",
-   "stage": 1,
-   "stage_name": "Checks rerun",
-   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "stage": 2,
+   "stage_name": "Reading guide written",
+   "needs_next": "two independent readers to sign the semantic read",
    "certified": 1,
    "accepted": 0,
    "refuted": 0,
@@ -149,6 +1157,7 @@
    "first_ask": "No independent mathematician has reported reading the proof, and there is no referee report",
    "first_ask_what": "a read cycle by a mathematician in the area who is not an author, signing or refusing each main step",
    "people": [
+    "Nervous Machine (automated second review, claude-opus-5-5 via Claude Code)",
     "Nervous Machine (Heidi Bennett; Claude Fable 5.1 as registrar and operator)"
    ],
    "outside": [],
@@ -156,7 +1165,7 @@
     "rerun": [
      "Nervous Machine"
     ],
-    "trace": false,
+    "trace": true,
     "reads": 0,
     "public_readings": [],
     "model_reviews": [],
@@ -167,33 +1176,34 @@
     "registries": [
      {
       "name": "DeepMind formal-conjectures",
-      "status": "solved",
-      "url": "https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/1133.lean",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1133.lean",
       "dim": false
      },
      {
       "name": "erdosproblems.com",
-      "status": "open",
+      "status": "open (Lean)",
       "url": "https://www.erdosproblems.com/"
      }
     ],
     "external": {
      "palomar": {
       "status": "none found",
-      "searched": "data.palomar-registry.org/api/v1/results by problem, claimant repository and topic, 2026-11-17"
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
      },
      "formal_conjectures": {
       "main_statement": "solved",
-      "formal_proof_linked": null,
-      "url": "https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/1133.lean",
-      "commit": "6751c0f043985ac6647db28a45a63afdf21acffe"
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000011",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1133.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
      },
      "erdosproblems": {
-      "state": "open",
-      "source": "https://github.com/teorth/erdosproblems/blob/641a78e3debdcbb2d53b936d3c4c7d9528c55a90/data/problems.yaml",
-      "commit": "641a78e3debdcbb2d53b936d3c4c7d9528c55a90"
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
      },
-     "dated": "2026-11-26",
+     "dated": "2026-12-28",
      "formalization": {
       "who": "peilinliu66-dev, \"with Codex AI assistance\"; not the claimant",
       "repository": "github.com/peilinliu66-dev/jsp940-erdos1133-formalization",
@@ -224,10 +1234,310 @@
     "jiaqiyang-fdu"
    ],
    "related": [],
-   "cycles": 1,
-   "last": "2026-11-27",
-   "last_text": "27 Nov 2026",
+   "cycles": 2,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
    "related_display": []
+  },
+  {
+   "repo": "DEBRIEF-math-erdos1139",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1139",
+   "label": "Erdős #1139",
+   "tooling": [],
+   "title": "The claimed solution of Erdős Problem #1139 (large gaps between integers with at most two prime factors)",
+   "area": "Number theory: almost primes",
+   "rests_on": "a Lean development registered with the Palomar registry whose argument was produced by an AI system with no human author, and an earlier unformalised proof posted on the problem's forum",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 2,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos1139.erdos_1139 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-06-000001"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1139.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-10-06-000001",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-06-000001",
+        "title": "Erdős 1139: large gaps between almost-primes",
+        "repository": "linrock/math-proofs",
+        "commit": "38ad7ea8de1efe526f665c2b5204465e5ed879fe",
+        "published_at": "2026-10-06T00:36:59Z",
+        "authors": [
+         "Linmiao Xu"
+        ],
+        "status": "registered",
+        "pinned_here": false,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-11-09-000017",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-09-000017",
+        "title": "Erdős Problem 881 for k = 2: infinite deletions from asymptotic bases of order two",
+        "repository": "BruceLoveLee000/erdos-lean-proofs",
+        "commit": "caacb396739c327a3444ab69ce56a68b4d8887fd",
+        "published_at": "2026-11-09T17:10:47Z",
+        "authors": [
+         "Bruce Lee"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-11-24-000011",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000011",
+        "title": "Erdős Problem 1139: unbounded gaps between integers with at most two prime factors",
+        "repository": "BruceLoveLee000/erdos-lean-proofs",
+        "commit": "f63ced2fab6b2d90dd3cca59f0efad7f7208c702",
+        "published_at": "2026-11-24T08:27:03Z",
+        "authors": [
+         "Bruce Lee"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-10-06-000001",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-06-000001",
+      "repository": "linrock/math-proofs",
+      "claimant": "Linmiao Xu"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000011",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1139.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/1139",
+   "source_owners": [
+    "brucelovelee000"
+   ],
+   "related": [],
+   "cycles": 3,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": []
+  },
+  {
+   "repo": "DEBRIEF-math-erdos1144",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1144",
+   "label": "Erdős #1144",
+   "tooling": [],
+   "title": "The claimed solution of Erdős Problem #1144 (large positive fluctuations of a random completely multiplicative function)",
+   "area": "Number theory: probability",
+   "rests_on": "an arXiv paper by two named authors and a Lean development",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 2,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos1144.erdos_1144 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000057"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1144.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-19-000057",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000057",
+        "title": "Erdős problem 1144 on completely multiplicative random signs",
+        "repository": "saasom/Erdos1144",
+        "commit": "697b6acea81a61f4016ae817c339863d94ffb0a2",
+        "published_at": "2026-12-19T04:42:41Z",
+        "authors": [
+         "Sigurd Høystad"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-19-000057",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000057",
+      "repository": "saasom/Erdos1144",
+      "claimant": "Sigurd Høystad"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000057",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/1144.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/1144",
+   "source_owners": [
+    "saasom"
+   ],
+   "related": [
+    {
+     "repo": "DEBRIEF-math-erdos524",
+     "label": "Erdős #524",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos524",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-erdos995",
+     "label": "Erdős #995",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos995",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    }
+   ],
+   "cycles": 1,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": [
+    {
+     "label": "Erdős #524, Erdős #995",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos524",
+     "relation": "same claimant",
+     "source": "ledger",
+     "links": [
+      [
+       "Erdős #524",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos524"
+      ],
+      [
+       "Erdős #995",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos995"
+      ]
+     ]
+    }
+   ]
   },
   {
    "repo": "DEBRIEF-math-erdos1177",
@@ -400,6 +1710,220 @@
    ]
   },
   {
+   "repo": "DEBRIEF-math-erdos1201",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201",
+   "label": "Erdős #1201",
+   "tooling": [],
+   "title": "The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)",
+   "area": "Number theory: prime factors of consecutive integers",
+   "rests_on": "one Lean development by one named person, made with AI assistance and registered with the Palomar registry; no written paper was found",
+   "stage": 0,
+   "stage_name": "Registered",
+   "needs_next": "an independent rerun of whatever is machine-checkable",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "first_ask_what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+   "people": [],
+   "outside": [],
+   "checks": {
+    "rerun": [],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [],
+    "external": {},
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": false,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/1201",
+   "source_owners": [
+    "miraleung"
+   ],
+   "related": [
+    {
+     "repo": "DEBRIEF-math-erdos1062",
+     "label": "Erdős #1062",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-erdos995",
+     "label": "Erdős #995",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos995",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    }
+   ],
+   "cycles": 0,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": [
+    {
+     "label": "Erdős #1062, Erdős #995",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062",
+     "relation": "same claimant",
+     "source": "ledger",
+     "links": [
+      [
+       "Erdős #1062",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062"
+      ],
+      [
+       "Erdős #995",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos995"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DEBRIEF-math-erdos3",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3",
+   "label": "Erdős #3",
+   "tooling": [],
+   "title": "The claimed solution of Erdős Problem #3 (sets with divergent reciprocal sum contain arbitrarily long arithmetic progressions)",
+   "area": "Number theory: arithmetic progressions",
+   "rests_on": "a preprint and a Lean development in a public repository",
+   "stage": 0,
+   "stage_name": "Registered",
+   "needs_next": "an independent rerun of whatever is machine-checkable",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "first_ask_what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+   "people": [],
+   "outside": [],
+   "checks": {
+    "rerun": [],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/3.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "none found",
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L38",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/3.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": false,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/3",
+   "source_owners": [
+    "openai"
+   ],
+   "related": [
+    {
+     "repo": "DEBRIEF-math-navierstokes-forced",
+     "label": "Navier–Stokes blow-up, forced (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-navierstokes-forced",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-primegaps",
+     "label": "Prime gaps ≤ 186 (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-primegaps",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-abc",
+     "label": "abc conjecture (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-abc",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    }
+   ],
+   "cycles": 0,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": [
+    {
+     "label": "Navier–Stokes blow-up, forced (OpenAI), Prime gaps ≤ 186 (OpenAI), abc conjecture (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-navierstokes-forced",
+     "relation": "same claimant",
+     "source": "ledger",
+     "links": [
+      [
+       "Navier–Stokes blow-up, forced (OpenAI)",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-navierstokes-forced"
+      ],
+      [
+       "Prime gaps ≤ 186 (OpenAI)",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-primegaps"
+      ],
+      [
+       "abc conjecture (OpenAI)",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-abc"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "repo": "DEBRIEF-math-erdos306",
    "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos306",
    "label": "Erdős #306",
@@ -490,32 +2014,33 @@
      {
       "name": "DeepMind formal-conjectures",
       "status": "solved, proof linked",
-      "url": "https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/306.lean",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/306.lean",
       "dim": false
      },
      {
       "name": "erdosproblems.com",
-      "status": "open",
+      "status": "open (Lean)",
       "url": "https://www.erdosproblems.com/"
      }
     ],
     "external": {
      "palomar": {
       "status": "none found",
-      "searched": "data.palomar-registry.org/api/v1/results by problem, claimant repository and topic, 2026-11-17"
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
      },
      "formal_conjectures": {
       "main_statement": "solved",
       "formal_proof_linked": "https://github.com/linrock/math-proofs/blob/e1a5e2a3317007f0e31b98bf2e80383187b31238/erdos-306/Solution.lean#L34",
-      "url": "https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/306.lean",
-      "commit": "6751c0f043985ac6647db28a45a63afdf21acffe"
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/306.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
      },
      "erdosproblems": {
-      "state": "open",
-      "source": "https://github.com/teorth/erdosproblems/blob/641a78e3debdcbb2d53b936d3c4c7d9528c55a90/data/problems.yaml",
-      "commit": "641a78e3debdcbb2d53b936d3c4c7d9528c55a90"
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
      },
-     "dated": "2026-11-17"
+     "dated": "2026-12-28"
     },
     "application": "none",
     "notes": 0
@@ -529,9 +2054,504 @@
    ],
    "related": [],
    "cycles": 3,
-   "last": "2026-11-17",
-   "last_text": "17 Nov 2026",
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
    "related_display": []
+  },
+  {
+   "repo": "DEBRIEF-math-erdos373",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos373",
+   "label": "Erdős #373",
+   "tooling": [],
+   "title": "The claimed solutions of Erdős Problem #373 (factorials that are products of smaller factorials)",
+   "area": "Number theory: factorials",
+   "rests_on": "two Lean developments, each built on OpenAI's claimed proof of the abc conjecture",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos373.erdos_373 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000029"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "open; variants solved",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/373.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-10-000029",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000029",
+        "title": "Erdős Problem 373 from the abc conjecture",
+        "repository": "markprizmic1-source/erdos373-abc-lean",
+        "commit": "7645045cff72e79a51639cb6081b43ac8bf2e939",
+        "published_at": "2026-12-10T10:01:47Z",
+        "authors": [
+         "Mark Vladimir Prizmic"
+        ],
+        "status": "registered",
+        "pinned_here": false,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-15-000022",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000022",
+        "title": "Erdős Problem 373 (unconditional, via OpenAI's Lean proof of abc)",
+        "repository": "markprizmic1-source/erdos373-lean",
+        "commit": "95789428061ba23a3fcda5509c0dbede0acbbc17",
+        "published_at": "2026-12-15T07:13:01Z",
+        "authors": [
+         "Mark Vladimir Prizmic"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-15-000036",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000036",
+        "title": "Erdős Problem 373",
+        "repository": "max-otc/crx-erdos-373",
+        "commit": "1116a2d9f6534135f84ab15e071672bff5fffb90",
+        "published_at": "2026-12-15T12:34:44Z",
+        "authors": [
+         "Max Guillabert"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-19-000145",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000145",
+        "title": "Surányi's Conjecture (Erdős Problem 373, suranyi variant)",
+        "repository": "Siddhartha-Mahajan/suranyi-lean",
+        "commit": "4bed305bd6c6483ccb9302893305b21e50e759c0",
+        "published_at": "2026-12-19T11:23:21Z",
+        "authors": [
+         "Siddhartha Mahajan"
+        ],
+        "status": "registered",
+        "pinned_here": false,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-21-000040",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000040",
+        "title": "Hickerson's conjecture and uniform finiteness for powers of factorials (Erdős 373)",
+        "repository": "anotb/power-factorials",
+        "commit": "0c18f3fc71e73e2b027c76bc0ba819a902fa8b38",
+        "published_at": "2026-12-21T05:40:28Z",
+        "authors": [
+         "Rahil Banthia"
+        ],
+        "status": "registered",
+        "pinned_here": false,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-10-000029",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000029",
+      "repository": "markprizmic1-source/erdos373-abc-lean",
+      "claimant": "Mark Vladimir Prizmic"
+     },
+     "formal_conjectures": {
+      "main_statement": "open; variants solved",
+      "formal_proof_linked": null,
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/373.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/373",
+   "source_owners": [
+    "markprizmic1-source",
+    "max-otc"
+   ],
+   "related": [
+    {
+     "repo": "DEBRIEF-math-erdos881",
+     "label": "Erdős #881",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos881",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    }
+   ],
+   "cycles": 5,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": [
+    {
+     "label": "Erdős #881",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos881",
+     "relation": "same claimant",
+     "source": "ledger",
+     "links": [
+      [
+       "Erdős #881",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos881"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DEBRIEF-math-erdos398",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos398",
+   "label": "Erdős #398",
+   "tooling": [],
+   "title": "The claimed solutions of Erdős Problem #398 (the Brocard–Ramanujan problem: factorials one less than a square)",
+   "area": "Number theory: factorials",
+   "rests_on": "an arXiv paper and two independent Lean developments, each using a height inequality from OpenAI's December 2026 release",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos398.erdos_398 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000163"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/398.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "falsifiable (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-18-000163",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000163",
+        "title": "Brocard–Ramanujan: the factorials one less than a square (Erdős 398)",
+        "repository": "alex-berish/maths",
+        "commit": "7f150ee2f22fc940ab1edb7b2af38062038b4cdb",
+        "published_at": "2026-12-18T18:45:06Z",
+        "authors": [
+         "Alex Berish"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-18-000178",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000178",
+        "title": "A Lean Proof of the Brocard–Ramanujan Conjecture (Erdős #398)",
+        "repository": "Tariolle/brocard-ramanujan",
+        "commit": "064826230832ae3fdbad50cc0b242df1a528839b",
+        "published_at": "2026-12-18T21:13:51Z",
+        "authors": [
+         "Florent Tariolle"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-18-000163",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000163",
+      "repository": "alex-berish/maths",
+      "claimant": "Alex Berish"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000178&version=1",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/398.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "falsifiable (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/398",
+   "source_owners": [
+    "alex-berish",
+    "tariolle"
+   ],
+   "related": [],
+   "cycles": 2,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": []
+  },
+  {
+   "repo": "DEBRIEF-math-erdos524",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos524",
+   "label": "Erdős #524",
+   "tooling": [],
+   "title": "The claimed solution of Erdős Problem #524 (the size of a random-sign polynomial on the interval from -1 to 1)",
+   "area": "Analysis: random polynomials",
+   "rests_on": "a published paper by Letwin and Sawhney for one half of the answer, and one Lean development by one named person, with a written account, registered with the Palomar registry",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos524.erdos_524 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/524.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-09-000027",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027",
+        "title": "Erdős Problem 524: Sharp upper envelope and exact deterministic constant lower envelope for random Littlewood polynomials on [-1, 1]",
+        "repository": "saasom/Erdos524",
+        "commit": "e8cc36f25e1e074690e341a2b01b7348cf9f2dcf",
+        "published_at": "2026-12-09T08:39:58Z",
+        "authors": [
+         "Sigurd Høystad"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-09-000027",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027",
+      "repository": "saasom/Erdos524",
+      "claimant": "Sigurd Høystad"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027&version=1",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/524.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/524",
+   "source_owners": [
+    "saasom"
+   ],
+   "related": [
+    {
+     "repo": "DEBRIEF-math-erdos1144",
+     "label": "Erdős #1144",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1144",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-erdos995",
+     "label": "Erdős #995",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos995",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    }
+   ],
+   "cycles": 1,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": [
+    {
+     "label": "Erdős #1144, Erdős #995",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1144",
+     "relation": "same claimant",
+     "source": "ledger",
+     "links": [
+      [
+       "Erdős #1144",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1144"
+      ],
+      [
+       "Erdős #995",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos995"
+      ]
+     ]
+    }
+   ]
   },
   {
    "repo": "DEBRIEF-math-erdos550",
@@ -790,45 +2810,58 @@
      },
      {
       "name": "DeepMind formal-conjectures",
-      "status": "open; variants solved",
-      "url": "https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/593.lean",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/593.lean",
       "dim": false
      },
      {
       "name": "erdosproblems.com",
-      "status": "open",
+      "status": "open (Lean)",
       "url": "https://www.erdosproblems.com/"
      }
     ],
     "external": {
      "palomar": {
       "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-11-16-000018",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018",
+        "title": "Erdős Problem 593: classification of obligatory triple systems",
+        "repository": "SamPetkov/Erdos593-formalization",
+        "commit": "ea81bf26158876b457845f7998277fe47aa0fd02",
+        "published_at": "2026-11-16T14:05:21Z",
+        "authors": [
+         "Samuil Petkov"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
       "id": "PALOMAR-2026-11-16-000018",
       "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018",
-      "registered_at": "2026-11-16T14:05:21Z",
       "repository": "SamPetkov/Erdos593-formalization",
-      "commit": "ea81bf26158876b457845f7998277fe47aa0fd02",
-      "claimant": "Samuil Petkov",
-      "trust_level": "high",
-      "kernels": [
-       "nanoda",
-       "con-ron"
-      ],
-      "statement_check": "language model (codex:gpt-6-sol), outcome neutral",
-      "note": "a repository separate from the one pinned in this record (SamPetkov/Erdos593 at 70675e5)"
+      "claimant": "Samuil Petkov"
      },
      "formal_conjectures": {
-      "main_statement": "open; variants solved",
-      "formal_proof_linked": null,
-      "url": "https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/593.lean",
-      "commit": "6751c0f043985ac6647db28a45a63afdf21acffe"
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/593.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
      },
      "erdosproblems": {
-      "state": "open",
-      "source": "https://github.com/teorth/erdosproblems/blob/641a78e3debdcbb2d53b936d3c4c7d9528c55a90/data/problems.yaml",
-      "commit": "641a78e3debdcbb2d53b936d3c4c7d9528c55a90"
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
      },
-     "dated": "2026-11-17"
+     "dated": "2026-12-28"
     },
     "application": "none",
     "notes": 0
@@ -885,8 +2918,8 @@
     }
    ],
    "cycles": 2,
-   "last": "2026-11-17",
-   "last_text": "17 Nov 2026",
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
    "related_display": [
     {
      "label": "Erdős #1177",
@@ -1049,6 +3082,116 @@
    "cycles": 1,
    "last": "2026-11-17",
    "last_text": "17 Nov 2026",
+   "related_display": []
+  },
+  {
+   "repo": "DEBRIEF-math-erdos701",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos701",
+   "label": "Erdős #701",
+   "tooling": [],
+   "title": "The claimed solution of Erdős Problem #701 (Chvátal's conjecture on intersecting subfamilies of a downward-closed family)",
+   "area": "Combinatorics: intersecting families",
+   "rests_on": "an arXiv paper by three named authors and two registered Lean developments",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "first_ask_what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000050"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/701.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "falsifiable (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-22-000050",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000050",
+        "title": "Erdős 701. Uniform stars in hereditary families",
+        "repository": "dawncx0825/JSP000571-chvatal-palomar",
+        "commit": "26908e821b96d55ff30d5dc164a6493987482f45",
+        "published_at": "2026-12-22T09:11:44Z",
+        "authors": [
+         "Xiru An"
+        ],
+        "status": "registered",
+        "pinned_here": false,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-22-000050",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000050",
+      "repository": "dawncx0825/JSP000571-chvatal-palomar",
+      "claimant": "Xiru An"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-17-000004",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/701.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "falsifiable (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/701",
+   "source_owners": [],
+   "related": [],
+   "cycles": 1,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
    "related_display": []
   },
   {
@@ -1219,6 +3362,216 @@
    ]
   },
   {
+   "repo": "DEBRIEF-math-erdos738",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos738",
+   "label": "Erdős #738",
+   "tooling": [],
+   "title": "The claimed solution of Erdős Problem #738 (triangle-free graphs of infinite chromatic number and induced trees), resting on a claimed proof of the Gyárfás–Sumner conjecture",
+   "area": "Graph theory: chromatic number",
+   "rests_on": "a Lean certificate released by four named mathematicians without a written proof, and a short Lean bridge by a third party",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos738.erdos_738 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000053"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/738.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-16-000053",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000053",
+        "title": "A proof of the Gyárfás-Sumner-conjecture",
+        "repository": "RaphaelSteiner21/gyarfas-sumner",
+        "commit": "403d60e417e1c7c0c7c25b18bb2e7962ab4c2104",
+        "published_at": "2026-12-16T17:44:10Z",
+        "authors": [
+         "Jedrzej Hodor",
+         "Freddie Illingworth",
+         "Piotr Micek",
+         "Raphael Steiner"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-19-000233",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000233",
+        "title": "Erdős Problem #738 (JSP-000606): de Bruijn–Erdős Compactness Bridge",
+        "repository": "dumbjack/erdos-738-lean",
+        "commit": "c01d2030ce6c7541d08bf26ab0b5e8411e1a5fff",
+        "published_at": "2026-12-19T17:02:34Z",
+        "authors": [
+         "Hong Haomiao"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-16-000053",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000053",
+      "repository": "RaphaelSteiner21/gyarfas-sumner",
+      "claimant": "Jedrzej Hodor, Freddie Illingworth, Piotr Micek, Raphael Steiner"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000233",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/738.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/738",
+   "source_owners": [
+    "dumbjack",
+    "raphaelsteiner21"
+   ],
+   "related": [],
+   "cycles": 2,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": []
+  },
+  {
+   "repo": "DEBRIEF-math-erdos742",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos742",
+   "label": "Erdős #742",
+   "tooling": [],
+   "title": "The claimed solution of Erdős Problem #742 (the Murty–Simon conjecture on diameter-2-critical graphs)",
+   "area": "Graph theory: extremal problems",
+   "rests_on": "an arXiv paper by two named mathematicians and a registered Lean development",
+   "stage": 0,
+   "stage_name": "Registered",
+   "needs_next": "an independent rerun of whatever is machine-checkable",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "first_ask_what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+   "people": [],
+   "outside": [],
+   "checks": {
+    "rerun": [],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/742.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "decidable (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "none found",
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000011",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/742.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "decidable (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": false,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/742",
+   "source_owners": [],
+   "related": [],
+   "cycles": 0,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": []
+  },
+  {
    "repo": "DEBRIEF-math-erdos768",
    "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos768",
    "label": "Erdős #768",
@@ -1277,9 +3630,9 @@
     "registries": [
      {
       "name": "DeepMind formal-conjectures",
-      "status": "no file",
-      "url": "https://github.com/google-deepmind/formal-conjectures",
-      "dim": true
+      "status": "open",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/768.lean",
+      "dim": false
      },
      {
       "name": "erdosproblems.com",
@@ -1290,20 +3643,21 @@
     "external": {
      "palomar": {
       "status": "none found",
-      "searched": "data.palomar-registry.org/api/v1/results by problem, claimant repository and topic, 2026-11-17"
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
      },
      "formal_conjectures": {
-      "main_statement": "no file",
+      "main_statement": "open",
       "formal_proof_linked": null,
-      "url": null,
-      "commit": "6751c0f043985ac6647db28a45a63afdf21acffe"
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/768.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
      },
      "erdosproblems": {
       "state": "open",
-      "source": "https://github.com/teorth/erdosproblems/blob/641a78e3debdcbb2d53b936d3c4c7d9528c55a90/data/problems.yaml",
-      "commit": "641a78e3debdcbb2d53b936d3c4c7d9528c55a90"
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
      },
-     "dated": "2026-11-17"
+     "dated": "2026-12-28"
     },
     "application": "none",
     "notes": 0
@@ -1358,8 +3712,8 @@
     }
    ],
    "cycles": 2,
-   "last": "2026-11-17",
-   "last_text": "17 Nov 2026",
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
    "related_display": [
     {
      "label": "Erdős #1177, Erdős #550, Erdős #593, Erdős #731",
@@ -1486,6 +3840,966 @@
    "related_display": []
   },
   {
+   "repo": "DEBRIEF-math-erdos881",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos881",
+   "label": "Erdős #881",
+   "tooling": [],
+   "title": "The claimed negative answer to Erdős Problem #881 (removing an infinite set from a minimal additive basis)",
+   "area": "Number theory: additive bases",
+   "rests_on": "an arXiv paper by two named authors and a Lean development",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos881.erdos_881 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-09-000017"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/881.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-11-09-000017",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-09-000017",
+        "title": "Erdős Problem 881 for k = 2: infinite deletions from asymptotic bases of order two",
+        "repository": "BruceLoveLee000/erdos-lean-proofs",
+        "commit": "caacb396739c327a3444ab69ce56a68b4d8887fd",
+        "published_at": "2026-11-09T17:10:47Z",
+        "authors": [
+         "Bruce Lee"
+        ],
+        "status": "registered",
+        "pinned_here": false,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-03-000121",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000121",
+        "title": "Erdős Problem 881: a negative answer",
+        "repository": "max-otc/crx-erdos-881",
+        "commit": "41353a7b3b1e9faf39b1360da42099d8e0fd251d",
+        "published_at": "2026-12-03T22:55:17Z",
+        "authors": [
+         "Max Guillabert"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "nanoda",
+         "con-ron"
+        ],
+        "statement_review": "codex:gpt-6-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-11-09-000017",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-09-000017",
+      "repository": "BruceLoveLee000/erdos-lean-proofs",
+      "claimant": "Bruce Lee"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000121&version=1",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/881.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/881",
+   "source_owners": [
+    "max-otc"
+   ],
+   "related": [
+    {
+     "repo": "DEBRIEF-math-erdos373",
+     "label": "Erdős #373",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos373",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    }
+   ],
+   "cycles": 2,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": [
+    {
+     "label": "Erdős #373",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos373",
+     "relation": "same claimant",
+     "source": "ledger",
+     "links": [
+      [
+       "Erdős #373",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos373"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DEBRIEF-math-erdos943",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos943",
+   "label": "Erdős #943",
+   "tooling": [],
+   "title": "The claimed solution of Erdős Problem #943 (how many ways a number is a sum of two powerful numbers)",
+   "area": "Number theory: powerful numbers",
+   "rests_on": "a preprint by one named author developed with AI assistants, a Lean development registered with the Palomar registry that uses a Lean theorem released by OpenAI, and a separate Lean development of a weaker bound",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 3,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos943.erdos_943 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/943.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-11-000064",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064",
+        "title": "Sums of two powerful numbers: r(n) << n^(7/18 + epsilon) (towards Erdős Problem 943)",
+        "repository": "ahaytoumi97/erdos-943-seven-eighteenths",
+        "commit": "29f6743914fb2b75231495231e402984d274adab",
+        "published_at": "2026-12-11T22:32:44Z",
+        "authors": [
+         "Adam Haytoumi"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-18-000012",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012",
+        "title": "Erdős Problem 943 on sums of two powerful numbers",
+        "repository": "royvanrijn/jacobian-research",
+        "commit": "6f4b70168ca5613fe06c02062d35f09acc12c220",
+        "published_at": "2026-12-18T06:21:04Z",
+        "authors": [
+         "Roy van Rijn"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-20-000137",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000137",
+        "title": "Sums of two powerful numbers (Erdős Problem 943): the conjecture under the truncated Vojta inequality, Wigert's divisor bound, and a lower bound",
+        "repository": "ahaytoumi97/erdos-943-seven-eighteenths",
+        "commit": "9d2f1b475781e35c329af7263de99b16e992809e",
+        "published_at": "2026-12-20T19:20:04Z",
+        "authors": [
+         "Adam Haytoumi"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-11-000064",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064",
+      "repository": "ahaytoumi97/erdos-943-seven-eighteenths",
+      "claimant": "Adam Haytoumi"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/943.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/943",
+   "source_owners": [
+    "ahaytoumi97",
+    "royvanrijn"
+   ],
+   "related": [],
+   "cycles": 3,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": []
+  },
+  {
+   "repo": "DEBRIEF-math-erdos995",
+   "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos995",
+   "label": "Erdős #995",
+   "tooling": [],
+   "title": "The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)",
+   "area": "Analysis: lacunary sequences and metric number theory",
+   "rests_on": "two Lean developments by two different people, each registered with the Palomar registry, one with a written account",
+   "stage": 1,
+   "stage_name": "Checks rerun",
+   "needs_next": "a reading guide that traces each formal statement to its definitions",
+   "certified": 0,
+   "accepted": 0,
+   "refuted": 0,
+   "open_gaps": 2,
+   "first_ask": "Do the formal statements say what the problem asks?",
+   "first_ask_what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos995.erdos_995 in google-deepmind/formal-conjectures, then a human read of any difference",
+   "people": [
+    "Palomar registry"
+   ],
+   "outside": [
+    "Palomar registry"
+   ],
+   "checks": {
+    "rerun": [
+     "Palomar registry"
+    ],
+    "trace": false,
+    "reads": 0,
+    "public_readings": [],
+    "model_reviews": [],
+    "disputes": 0,
+    "signed": 0,
+    "refused": 0,
+    "reports": [],
+    "registries": [
+     {
+      "name": "Palomar registry",
+      "status": "registered",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007"
+     },
+     {
+      "name": "DeepMind formal-conjectures",
+      "status": "solved, proof linked",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/995.lean",
+      "dim": false
+     },
+     {
+      "name": "erdosproblems.com",
+      "status": "open (Lean)",
+      "url": "https://www.erdosproblems.com/"
+     }
+    ],
+    "external": {
+     "palomar": {
+      "status": "registered",
+      "entries": [
+       {
+        "id": "PALOMAR-2026-12-09-000007",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007",
+        "title": "Erdős Problem 995: Disproof of the o(N√(log log N)) lacunary dilation bound and sharp o(N√(log N)) threshold",
+        "repository": "saasom/Erdos995",
+        "commit": "7754f40734a437cc0e9e5967461ae979c48ad9ef",
+        "published_at": "2026-12-09T02:35:33Z",
+        "authors": [
+         "Sigurd Høystad"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000021",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000021",
+        "title": "Proof of arXiv:2501.03234 Conjecture 4.4 (Theta Arithmetic Sum Growth)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T06:45:21Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000057",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000057",
+        "title": "Proof of Erdős Problem 944 (Vertex-Critical Graphs Far from Edge-Criticality)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T21:17:20Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000058",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000058",
+        "title": "Proof of Erdős Problem 911 (Size Ramsey Numbers at High Average Degree)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T21:42:27Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000059",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000059",
+        "title": "Disproof of Erdős Problem 60 (Supersaturation of 4-Cycles Above ex(n; C_4))",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T22:05:10Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000060",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000060",
+        "title": "Disproof of Erdős Problem 664 (Block Design Variant)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T22:23:47Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000061",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000061",
+        "title": "Disproof of Jaeger's Petersen Coloring Conjecture",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+        "published_at": "2026-12-09T22:44:45Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000062",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000062",
+        "title": "Disproof of the O(log N) Additive Complement Bound for Primes (Erdos Problem 32 Variant)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "bddfca8a6dc44a2b75f85d2d911dd6216cab6ba2",
+        "published_at": "2026-12-09T23:05:16Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000063",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000063",
+        "title": "Almost-Everywhere Pointwise Lower Bound for Lebesgue Functions (Erdos Problem 1132 Part ii)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "bddfca8a6dc44a2b75f85d2d911dd6216cab6ba2",
+        "published_at": "2026-12-09T23:23:33Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000064",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000064",
+        "title": "Affirmative Resolution of Owings's Sumset Conjecture (Erdos Problem 1199)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "fe89b6601e7a779f9a0a9832644ef2b1dbdcad17",
+        "published_at": "2026-12-09T23:43:38Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-09-000065",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000065",
+        "title": "Proof of Green's Open Problem 55 (Diagonal Gowers-Type Inverse Theorem)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-09T23:57:15Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000001",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000001",
+        "title": "Disproof of Green's Open Problem 85 (Carbery's Rectangle Problem)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T00:14:46Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000002",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000002",
+        "title": "Proof of Erdős Problem 620 (Erdős–Rogers Function f_{3,4}(n))",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T00:39:02Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000003",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000003",
+        "title": "Existence of a Periodic Golay Pair of Length 106",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T00:57:38Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000004",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000004",
+        "title": "Proof of OEIS A180017 Conjecture (All Integers Occur Infinitely Often as s_3(n) - s_2(n))",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T01:13:28Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000005",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000005",
+        "title": "Disproof of Erdős Problem 394 (Erdős–Hall Conjecture)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T01:25:37Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000006",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000006",
+        "title": "Improved Subexponential Upper Bound for Erdős Problem 1063",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T01:41:02Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000007",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000007",
+        "title": "Erdős Problem 160 (Improved Upper Bound)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T02:05:50Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-10-000008",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000008",
+        "title": "Proof of Erdős Problem 1183 Part (iii) (Monochromatic Union-Closed Families)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+        "published_at": "2026-12-10T02:20:58Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-11-000004",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000004",
+        "title": "Proof of Erdős Problem 1062 Part (ii) (Limiting Density and Irrationality of Fork-Free Sets)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "60cf10124cad22ed808ba7d20baf0d50bdfc64b1",
+        "published_at": "2026-12-11T01:25:41Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000011",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000011",
+        "title": "Erdős Problem 995 (Disproof)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T02:49:48Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000012",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000012",
+        "title": "Proof of Erdős Problem 1201 (Greatest Prime Factor of Consecutive Products)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T03:07:52Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000013",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000013",
+        "title": "Proof of Erdős Problem 1189 Part (iii) (Maximum Reciprocal Sum of Irreducible Covering Sets)",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T03:23:07Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000014",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000014",
+        "title": "Disproof of the Invariant Subspace Problem on Separable Complex Hilbert Space",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T03:39:22Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-12-000016",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000016",
+        "title": "Elliptic Curve over Q of Rank at Least 32",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "c1c94d8ad5cf4b2b9718d0fc8488249825257322",
+        "published_at": "2026-12-12T04:12:56Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       },
+       {
+        "id": "PALOMAR-2026-12-20-000060",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000060",
+        "title": "Erdős Problem 332 Variant (Sufficient Progression Conditions for Syndetic D(A))",
+        "repository": "miraleung/formal-conjectures-proofs",
+        "commit": "65c92878f0be81f2dfb859addf1aea3edc5174ed",
+        "published_at": "2026-12-20T10:53:46Z",
+        "authors": [
+         "Mira Leung"
+        ],
+        "status": "registered",
+        "pinned_here": true,
+        "trust_level": "high",
+        "kernels": [
+         "con-ron",
+         "nanoda"
+        ],
+        "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+       }
+      ],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+      "id": "PALOMAR-2026-12-09-000007",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007",
+      "repository": "saasom/Erdos995",
+      "claimant": "Sigurd Høystad"
+     },
+     "formal_conjectures": {
+      "main_statement": "solved",
+      "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007&version=1",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/995.lean",
+      "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+     },
+     "erdosproblems": {
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+      "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+     },
+     "dated": "2026-12-28"
+    },
+    "application": "none",
+    "notes": 0
+   },
+   "machine_checked": true,
+   "human_signed": false,
+   "no_lean": false,
+   "problem_url": "https://www.erdosproblems.com/995",
+   "source_owners": [
+    "miraleung",
+    "saasom"
+   ],
+   "related": [
+    {
+     "repo": "DEBRIEF-math-erdos1062",
+     "label": "Erdős #1062",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-erdos1144",
+     "label": "Erdős #1144",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1144",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-erdos1201",
+     "label": "Erdős #1201",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-erdos524",
+     "label": "Erdős #524",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos524",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    }
+   ],
+   "cycles": 26,
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
+   "related_display": [
+    {
+     "label": "Erdős #1062, Erdős #1144, Erdős #1201, Erdős #524",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062",
+     "relation": "same claimant",
+     "source": "ledger",
+     "links": [
+      [
+       "Erdős #1062",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062"
+      ],
+      [
+       "Erdős #1144",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1144"
+      ],
+      [
+       "Erdős #1201",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201"
+      ],
+      [
+       "Erdős #524",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos524"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "repo": "DEBRIEF-math-grh-masullo",
    "url": "https://github.com/Nervous-Machine/DEBRIEF-math-grh-masullo",
    "label": "Generalized Riemann Hypothesis (Masullo)",
@@ -1559,7 +4873,7 @@
        "changed": true
       }
      ],
-     "dated": "2026-11-23",
+     "dated": "2026-12-28",
      "public_reactions": [
       {
        "who": "Hassana Labs (Leon Chlon), by a reinforcement-learning \"verified debate\" model over one weekend",
@@ -1570,7 +4884,23 @@
        "by_a_model": true,
        "note": "The reader is a model and the signature is a company's, so this is a report, not a read cycle: it does not close the reading gap, and it is not a specialist's check of anything. What the Lean checks is the reviewers' own statements, not the manuscript's: the key theorem, remainder_independent_iff_critical_line in lean/spectral/Proof-28b15828da3e/Proof.lean (receipt-1.json: exit code 0, 106 s, axioms propext, Classical.choice, Quot.sound; source hash matches), is about an arbitrary entire function f with a zero count O(R log R), takes the corrected trace formula as a hypothesis in the form \"the sum over zeros within width a of the line tends to G minus remainder(a)\", and concludes that the remainder is the same for all widths if and only if f has no zero off the line. Read plainly: if the trace formula is of that form, then the step the draft would need is a restatement of the conclusion. The Chapter 13 statement for K = Q, chapter13_paired_control_iff_riemannHypothesis, is likewise conditional on an interface (Chapter13RegularizedLimit D) and concludes Mathlib's RiemannHypothesis from a control condition and back. Both are machine-checked diagnoses of the argument's shape; neither proves or refutes the trace formula on the draft's actual objects. On this record: no formal deduction of the main theorem exists (EG1 unchanged); no independent mathematician has read the draft under their name (EG2 unchanged); the author has not released Chapter 13 (EG3 unchanged, and the report confirms the placeholders page by page); the trace-formula dispute now has a public, specific form, that 12.5.1.1 sums only interior zeros while the trace it cites runs over the closed strip, with the equivalence above as its consequence, though this is a structural defect and not the numerical counterexample reported on the Zulip (EG4 remains open on that ask); the appendix errata have a second, larger list beside them, 21 of the 44 overlapping earlier reports, still unchecked by a specialist (EG5 unchanged). The report's own list of what is \"not yet\" proved is the honest part of the page and is the part this record relies on. A rerun of the 531 standalone sources under a pre-registration is feasible and would make the receipts a second-party fact; it has not been done. The note is one of about ten outside reports on the draft indexed at github.com/mccorvie/riemann-masullo/blob/main/OUTSIDE_REPORTS.md (Yonemoto, Nielsen, Golub/Refine, Nayebi, Goyal, Naslund, Baez and others), most of them AI-generated and most dated 20 to 22 November; this one carries the largest Lean component."
       }
-     ]
+     ],
+     "palomar": {
+      "status": "none found",
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
+     },
+     "formal_conjectures": {
+      "main_statement": "not applicable",
+      "formal_proof_linked": null,
+      "url": null,
+      "commit": null
+     },
+     "erdosproblems": {
+      "state": "not applicable",
+      "source": null,
+      "commit": null
+     }
     },
     "application": "none",
     "notes": 0
@@ -1594,8 +4924,8 @@
     }
    ],
    "cycles": 0,
-   "last": "2026-11-23",
-   "last_text": "23 Nov 2026",
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
    "related_display": [
     {
      "label": "Riemann Hypothesis (Alpöge, with Claude)",
@@ -1714,7 +5044,7 @@
       "review_status": "self-assessed",
       "method": "GPT-6 Astra agents, Codex framework"
      },
-     "dated": "2026-11-22",
+     "dated": "2026-12-28",
      "pages": [
       {
        "name": "Clay Mathematics Institute",
@@ -1738,7 +5068,23 @@
        "status": "research solved",
        "changed": true
       }
-     ]
+     ],
+     "palomar": {
+      "status": "none found",
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
+     },
+     "formal_conjectures": {
+      "main_statement": "not applicable",
+      "formal_proof_linked": null,
+      "url": null,
+      "commit": null
+     },
+     "erdosproblems": {
+      "state": "not applicable",
+      "source": null,
+      "commit": null
+     }
     },
     "application": "none",
     "notes": 0
@@ -1763,6 +5109,16 @@
      ]
     },
     {
+     "repo": "DEBRIEF-math-erdos3",
+     "label": "Erdős #3",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
      "repo": "DEBRIEF-math-primegaps",
      "label": "Prime gaps ≤ 186 (OpenAI)",
      "url": "https://github.com/Nervous-Machine/DEBRIEF-math-primegaps",
@@ -1771,11 +5127,21 @@
      "relations": [
       "same claimant"
      ]
+    },
+    {
+     "repo": "DEBRIEF-math-abc",
+     "label": "abc conjecture (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-abc",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
     }
    ],
    "cycles": 0,
-   "last": "2026-11-22",
-   "last_text": "22 Nov 2026",
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
    "related_display": [
     {
      "label": "Navier–Stokes blow-up, unforced (Alpöge and Buckmaster)",
@@ -1784,14 +5150,22 @@
      "source": "maintainer"
     },
     {
-     "label": "Prime gaps ≤ 186 (OpenAI)",
-     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-primegaps",
+     "label": "Erdős #3, Prime gaps ≤ 186 (OpenAI), abc conjecture (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3",
      "relation": "same claimant",
      "source": "ledger",
      "links": [
       [
+       "Erdős #3",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3"
+      ],
+      [
        "Prime gaps ≤ 186 (OpenAI)",
        "https://github.com/Nervous-Machine/DEBRIEF-math-primegaps"
+      ],
+      [
+       "abc conjecture (OpenAI)",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-abc"
       ]
      ]
     }
@@ -1955,7 +5329,23 @@
        "changed": true
       }
      ],
-     "dated": "2026-11-22"
+     "dated": "2026-12-28",
+     "palomar": {
+      "status": "none found",
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
+     },
+     "formal_conjectures": {
+      "main_statement": "not applicable",
+      "formal_proof_linked": null,
+      "url": null,
+      "commit": null
+     },
+     "erdosproblems": {
+      "state": "not applicable",
+      "source": null,
+      "commit": null
+     }
     },
     "application": "none",
     "notes": 0
@@ -1991,8 +5381,8 @@
     }
    ],
    "cycles": 1,
-   "last": "2026-11-22",
-   "last_text": "22 Nov 2026",
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
    "related_display": [
     {
      "label": "Navier–Stokes blow-up, forced (OpenAI)",
@@ -2112,9 +5502,29 @@
      ]
     },
     {
+     "repo": "DEBRIEF-math-erdos3",
+     "label": "Erdős #3",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
      "repo": "DEBRIEF-math-navierstokes-forced",
      "label": "Navier–Stokes blow-up, forced (OpenAI)",
      "url": "https://github.com/Nervous-Machine/DEBRIEF-math-navierstokes-forced",
+     "relation": "same claimant",
+     "source": "ledger",
+     "relations": [
+      "same claimant"
+     ]
+    },
+    {
+     "repo": "DEBRIEF-math-abc",
+     "label": "abc conjecture (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-abc",
      "relation": "same claimant",
      "source": "ledger",
      "relations": [
@@ -2133,14 +5543,22 @@
      "source": "maintainer"
     },
     {
-     "label": "Navier–Stokes blow-up, forced (OpenAI)",
-     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-navierstokes-forced",
+     "label": "Erdős #3, Navier–Stokes blow-up, forced (OpenAI), abc conjecture (OpenAI)",
+     "url": "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3",
      "relation": "same claimant",
      "source": "ledger",
      "links": [
       [
+       "Erdős #3",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-erdos3"
+      ],
+      [
        "Navier–Stokes blow-up, forced (OpenAI)",
        "https://github.com/Nervous-Machine/DEBRIEF-math-navierstokes-forced"
+      ],
+      [
+       "abc conjecture (OpenAI)",
+       "https://github.com/Nervous-Machine/DEBRIEF-math-abc"
       ]
      ]
     }
@@ -2341,7 +5759,7 @@
        "what": "the 25 November rewriting, compact edition: build, standard axioms only, kernel replay of 794 modules, lake comparator --paranoid without its sandbox, all six kernels accept (cycle external-2026-11-27-sernau)"
       }
      ],
-     "dated": "2026-11-27",
+     "dated": "2026-12-28",
      "lean_mathlib_joint_statement": {
       "who": "\"Lean and Mathlib communities\"; the page says the statement is endorsed by the Lean FRO and the Mathlib Initiative; no individual is named",
       "dated": "2026-11-21 13:55",
@@ -2523,7 +5941,23 @@
       "kernel_replay": "794 of 794 accepted",
       "comparator": "lake comparator --paranoid with --inadvisably-no-sandbox (the cluster blocks the sandbox): all six kernels accept, \"Your solution is okay!\", 2026-11-26"
      },
-     "not_yet": "no mathematician has reported reading either edition (Naskręcki's note, 25 November)"
+     "not_yet": "no mathematician has reported reading either edition (Naskręcki's note, 25 November)",
+     "palomar": {
+      "status": "none found",
+      "entries": [],
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28"
+     },
+     "formal_conjectures": {
+      "main_statement": "not applicable",
+      "formal_proof_linked": null,
+      "url": null,
+      "commit": null
+     },
+     "erdosproblems": {
+      "state": "not applicable",
+      "source": null,
+      "commit": null
+     }
     },
     "application": "none",
     "notes": 1
@@ -2557,8 +5991,8 @@
     }
    ],
    "cycles": 13,
-   "last": "2026-11-27",
-   "last_text": "27 Nov 2026",
+   "last": "2026-12-28",
+   "last_text": "28 Dec 2026",
    "related_display": [
     {
      "label": "Generalized Riemann Hypothesis (Masullo)",

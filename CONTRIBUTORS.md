@@ -6,6 +6,239 @@ down before looking. Each entry links to the record it belongs to. Names appear 
 
 Newest first. Generated from the mission ledgers by `tools/contributors.py`; to be added, contribute a cycle (see `CONTRIBUTING.md`).
 
+## Palomar registry
+
+**22 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #701 (Chvátal's conjecture on intersecting subfamilies of a downward-closed family)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos701)  
+The Palomar registry registered Xiru An's formalisation (dawncx0825/JSP000571-chvatal-palomar) after replaying its proof through independent kernels; a language model judged the statement. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos701/blob/main/SCORECARD.md)
+
+**21 December 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #373 (factorials that are products of smaller factorials)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373)  
+The Palomar registry registered Rahil Banthia's formalisation (anotb/power-factorials) after replaying its proof through independent kernels; a language model judged the statement. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373/blob/main/SCORECARD.md)
+
+**20 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**20 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #943 (how many ways a number is a sum of two powerful numbers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943)  
+The Palomar registry registered Adam Haytoumi's formalisation (ahaytoumi97/erdos-943-seven-eighteenths) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943/blob/main/SCORECARD.md)
+
+**20 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**19 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1144 (large positive fluctuations of a random completely multiplicative function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1144)  
+The Palomar registry registered Sigurd Høystad's formalisation (saasom/Erdos1144) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1144/blob/main/SCORECARD.md)
+
+**19 December 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #373 (factorials that are products of smaller factorials)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373)  
+The Palomar registry registered Siddhartha Mahajan's formalisation (Siddhartha-Mahajan/suranyi-lean) after replaying its proof through independent kernels; a language model judged the statement. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373/blob/main/SCORECARD.md)
+
+**19 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #738 (triangle-free graphs of infinite chromatic number and induced trees), resting on a claimed proof of the Gyárfás–Sumner conjecture](https://github.com/Nervous-Machine/DEBRIEF-math-erdos738)  
+The Palomar registry registered Hong Haomiao's formalisation (dumbjack/erdos-738-lean) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos738/blob/main/SCORECARD.md)
+
+**18 December 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #398 (the Brocard–Ramanujan problem: factorials one less than a square)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos398)  
+The Palomar registry registered Alex Berish's formalisation (alex-berish/maths) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos398/blob/main/SCORECARD.md)
+
+**18 December 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #398 (the Brocard–Ramanujan problem: factorials one less than a square)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos398)  
+The Palomar registry registered Florent Tariolle's formalisation (Tariolle/brocard-ramanujan) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos398/blob/main/SCORECARD.md)
+
+**18 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #943 (how many ways a number is a sum of two powerful numbers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943)  
+The Palomar registry registered Roy van Rijn's formalisation (royvanrijn/jacobian-research) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943/blob/main/SCORECARD.md)
+
+**16 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #738 (triangle-free graphs of infinite chromatic number and induced trees), resting on a claimed proof of the Gyárfás–Sumner conjecture](https://github.com/Nervous-Machine/DEBRIEF-math-erdos738)  
+The Palomar registry registered Jedrzej Hodor, Freddie Illingworth, Piotr Micek, Raphael Steiner's formalisation (RaphaelSteiner21/gyarfas-sumner) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos738/blob/main/SCORECARD.md)
+
+**15 December 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #373 (factorials that are products of smaller factorials)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373)  
+The Palomar registry registered Mark Vladimir Prizmic's formalisation (markprizmic1-source/erdos373-lean) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373/blob/main/SCORECARD.md)
+
+**15 December 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #373 (factorials that are products of smaller factorials)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373)  
+The Palomar registry registered Max Guillabert's formalisation (max-otc/crx-erdos-373) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373/blob/main/SCORECARD.md)
+
+**14 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #1033 (a triangle of large degree sum in a dense graph)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1033)  
+The Palomar registry registered ukniusanqian-alt's formalisation (ukniusanqian-alt/erdos1033-k3-lean) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1033/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**11 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**11 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #943 (how many ways a number is a sum of two powerful numbers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943)  
+The Palomar registry registered Adam Haytoumi's formalisation (ahaytoumi97/erdos-943-seven-eighteenths) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943/blob/main/SCORECARD.md)
+
+**11 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #373 (factorials that are products of smaller factorials)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373)  
+The Palomar registry registered Mark Vladimir Prizmic's formalisation (markprizmic1-source/erdos373-abc-lean) after replaying its proof through independent kernels; a language model judged the statement. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #524 (the size of a random-sign polynomial on the interval from -1 to 1)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos524)  
+The Palomar registry registered Sigurd Høystad's formalisation (saasom/Erdos524) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos524/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Sigurd Høystad's formalisation (saasom/Erdos995) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
+
+**4 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #1033 (a triangle of large degree sum in a dense graph)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1033)  
+The Palomar registry registered ukniusanqian-alt's formalisation (ukniusanqian-alt/erdos1033-lower-lean) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1033/blob/main/SCORECARD.md)
+
+**3 December 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #1002 (the limiting distribution of a normalised sawtooth sum)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1002)  
+The Palomar registry registered Sangyoon Kwon, Ibrahim Mian, Shayaan Siddique's formalisation (ronut01/erdos1002-lean) after replaying its proof through independent kernels; a language model judged the statement. Bears on the open question: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1002/blob/main/SCORECARD.md)
+
+**3 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #881 (removing an infinite set from a minimal additive basis)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos881)  
+The Palomar registry registered Max Guillabert's formalisation (max-otc/crx-erdos-881) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos881/blob/main/SCORECARD.md)
+
+**28 November 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #1033 (a triangle of large degree sum in a dense graph)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1033)  
+The Palomar registry registered Alexander Wilms's formalisation (8xp4jtb47i5h/erdos1033-lean) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1033/blob/main/SCORECARD.md)
+
+**24 November 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1139 (large gaps between integers with at most two prime factors)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1139)  
+The Palomar registry registered Bruce Lee's formalisation (BruceLoveLee000/erdos-lean-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1139/blob/main/SCORECARD.md)
+
+**16 November 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #593 (finite triple systems forced by uncountable chromatic number)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos593)  
+The Palomar registry registered Samuil Petkov's formalisation on 2026-11-16 after replaying its proof through two independent kernels (nanoda and con-ron); a language model judged the statement. Bears on the open question: Eric Li's Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos593/blob/main/SCORECARD.md)
+
+**9 November 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1139 (large gaps between integers with at most two prime factors)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1139)  
+The Palomar registry registered Bruce Lee's formalisation (BruceLoveLee000/erdos-lean-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1139/blob/main/SCORECARD.md)
+
+**9 November 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #881 (removing an infinite set from a minimal additive basis)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos881)  
+The Palomar registry registered Bruce Lee's formalisation (BruceLoveLee000/erdos-lean-proofs) after replaying its proof through independent kernels; a language model judged the statement. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos881/blob/main/SCORECARD.md)
+
+**3 November 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #1033 (a triangle of large degree sum in a dense graph)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1033)  
+The Palomar registry registered ukniusanqian-alt's formalisation (ukniusanqian-alt/erdos654-lean) after replaying its proof through independent kernels; a language model judged the statement. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1033/blob/main/SCORECARD.md)
+
+**6 October 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1139 (large gaps between integers with at most two prime factors)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1139)  
+The Palomar registry registered Linmiao Xu's formalisation (linrock/math-proofs) after replaying its proof through independent kernels; a language model judged the statement. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1139/blob/main/SCORECARD.md)
+
 ## Nervous Machine (Heidi Bennett; Claude Fable 5.1 as registrar and operator)
 
 **27 November 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1133 (polynomials agreeing with bounded data at most nodes)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1133)  
@@ -237,6 +470,11 @@ On 20 November Nervous Machine wrote a reading guide for the one question a buil
 **20 November 2026** · Reran the checks independently · [The claimed proof of the Riemann Hypothesis announced by Levent Alpöge on 20 November 2026, built with Claude and released as Lean 4 code](https://github.com/Nervous-Machine/DEBRIEF-math-riemann)  
 Our first build of the archive ran for three hours and nineteen minutes and stopped when the machine's disk filled. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. Bears on the open question: Compiled-output hashes agree byte for byte only between builds under the same absolute source path. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-riemann/blob/main/cycles/cycle1-rerun.yaml)
 
+## Nervous Machine (automated second review, claude-opus-5-5 via Claude Code)
+
+**17 November 2026** · Wrote a reading guide for the formal statements · [The claimed solution of Erdős Problem #1133 (polynomials agreeing with bounded data at most nodes)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1133)  
+An automated second review by claude-opus-5-5 via Claude Code compared the problem as posed with 1 formal statement(s) and recorded 7 difference(s), 1 of which might change the meaning. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1133/blob/main/SCORECARD.md)
+
 ## Nervous Machine (Heidi Bennett; Claude Code as the operating agent)
 
 **17 November 2026** · Wrote a reading guide for the formal statements · [The claimed solution of Erdős Problem #1177 (three statements about triple systems avoiding a fixed finite one)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1177)  
@@ -280,11 +518,6 @@ Nervous Machine then reran OpenAI's own checks on a Linux virtual machine, under
 
 **18 October 2026** · Ran a test written down before looking at the data · [Lunar radiation campaign (lunar orbit), built on the Mars structure](https://github.com/Nervous-Machine/DEBRIEF-space-lunar)  
 On October eighteenth, under a rule written before any 2024 solar-wind or cosmic-ray byte was read, Nervous Machine asked whether the two stream interfaces found at Mars in 2024 had also reached the Moon. Bears on the open question: Do solar-wind structures seen at Mars reach the Moon? [Record](https://github.com/Nervous-Machine/DEBRIEF-space-lunar/blob/main/SCORECARD.md)
-
-## Palomar registry
-
-**16 November 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #593 (finite triple systems forced by uncountable chromatic number)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos593)  
-The Palomar registry registered Samuil Petkov's formalisation on 2026-11-16 after replaying its proof through two independent kernels (nanoda and con-ron); a language model judged the statement. Bears on the open question: Eric Li's Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos593/blob/main/SCORECARD.md)
 
 ## Fredrik Prüzelius (with Claude Code) (GitHub: @pruzze)
 

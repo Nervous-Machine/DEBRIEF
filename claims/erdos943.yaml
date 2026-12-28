@@ -1,0 +1,57 @@
+name: erdos943
+label: "Erdős #943"
+title: "The claimed solution of Erdős Problem #943 (how many ways a number is a sum of two powerful numbers)"
+area: "Number theory: powerful numbers"
+rests_on: "a preprint by one named author developed with AI assistants, a Lean development registered with the Palomar registry that uses a Lean theorem released by OpenAI, and a separate Lean development of a weaker bound"
+short_version: >-
+  A number is powerful if every prime dividing it divides it at least twice. Erdős asked whether the number of ways
+  to write n as a sum of two powerful numbers grows more slowly than every power of n. In December 2026 Roy van Rijn
+  published a preprint and registered a Lean development claiming it does. The Lean project uses a port of a theorem
+  on joint radicals released by OpenAI. A few days earlier Adam Haytoumi registered a weaker, unconditional bound,
+  and his repository still says the problem is open. No independent person has put their name to a reading.
+  Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/943
+  posed: "Erdős (1976)"
+  plain: >-
+    Let A be the set of powerful numbers, those n for which p dividing n implies p^2 divides n. Is the number of
+    representations of n as a sum of two elements of A at most n^(o(1))? The claimed answer is yes.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/943.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 0e98cb7ca40f2f0c381faa24c5946ef90003e5b7, size: 2454, symbol: Erdos943.erdos_943}
+claims:
+  - by: "Roy van Rijn"
+    ai: "AI research assistants, especially OpenAI Codex, by the repository's README"
+    submitted: "2026-12-14"
+    where: https://hexagonmath.org/2612.02061v1
+    summary_plain: >-
+      A preprint, "Erdős Problem 943 and the Asymptotics of Square-Full Triples", and a Lean project whose only
+      target is the formal-conjectures statement. By the repository's account the registry entry covers the upper
+      bound for sums; the paper's further results on triples rely on written proofs.
+    notes_plain: "The result is one directory, results/square-full-sums-and-triples, of a larger repository; the count of Lean files is for the whole repository. The registry entry names an earlier snapshot, commit 6f4b70168ca5613fe06c02062d35f09acc12c220, which was not fetched here. The preprint was not reachable from this register and was not read."
+    artifacts:
+      - {kind: url, url: "https://hexagonmath.org/2612.02061v1"}
+      - {kind: repo, repo: royvanrijn/jacobian-research, commit: 677e96c0167556e0f25729eeb821ae7882ef0aff, commit_date: "2026-12-25T16:47:15+01:00", lean_files: 314, lakefile: false}
+      - {kind: url, url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012"}
+  - by: "Adam Haytoumi"
+    ai: "Claude in Claude Code, which wrote the mathematics and the Lean code under Haytoumi's direction, by the README; no human has independently reviewed the mathematics, by the same account"
+    submitted: "2026-12-11"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064
+    summary_plain: >-
+      A weaker bound, at most n^(7/18 + epsilon), without conditions, and the full conjecture under a truncated form
+      of Vojta's inequality taken as a hypothesis. The README states that the problem remains open and that this
+      repository does not prove the conjecture.
+    artifacts:
+      - {kind: repo, repo: ahaytoumi97/erdos-943-seven-eighteenths, commit: 9d2f1b475781e35c329af7263de99b16e992809e, commit_date: "2026-12-20T10:10:14+00:00", license: "present; terms not read", lean_files: 11, lakefile: true}
+record:
+  - {dated: "2026-12-11", text: "Haytoumi's bound of exponent 7/18 was registered with the Palomar registry."}
+  - {dated: "2026-12-14", text: "Van Rijn's preprint was published on Hexagon, by his repository's account."}
+  - {dated: "2026-12-18", text: "Van Rijn's Lean development of the full statement was registered with the Palomar registry."}
+  - {dated: "2026-12-20", text: "Haytoumi registered the conjecture conditional on a truncated Vojta inequality."}
+  - {dated: "2026-12-28", text: "formal-conjectures marks the statement solved, citing van Rijn. The problem database reads open, with a Lean formalisation recorded."}
+site_status: "listed as open, with a Lean formalisation recorded; not marked accepted by the site"
+extra_gaps:
+  - title: "The Lean proof uses a theorem released by OpenAI that this register has not examined"
+    spoken: "Van Rijn's Lean project includes a pinned port of OpenAI's Lean theorem on joint radicals. That theorem comes from the same December releases as the abc claim, which has its own record on this board with nothing yet run or read. If it is used as a proved Lean theorem, the kernel's acceptance covers it; what it rests on, and whether the port is the same statement, has not been looked at here."
+    what: "the port is compared with OpenAI's released statement, its axioms are printed, and a named reader says what the result depends on"
+    who: "anyone who can build the project, then a number theorist"
+    kind: read
+    expected_signal: "a rerun cycle printing the axioms of the main theorem, and a signed or refused read cycle on the dependency"

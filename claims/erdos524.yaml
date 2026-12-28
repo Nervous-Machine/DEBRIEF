@@ -1,0 +1,53 @@
+name: erdos524
+label: "Erdős #524"
+title: "The claimed solution of Erdős Problem #524 (the size of a random-sign polynomial on the interval from -1 to 1)"
+area: "Analysis: random polynomials"
+rests_on: "a published paper by Letwin and Sawhney for one half of the answer, and one Lean development by one named person, with a written account, registered with the Palomar registry"
+short_version: >-
+  Take a polynomial whose coefficients are plus or minus one, chosen by the binary digits of a random number, and
+  ask how large it gets between -1 and 1. Salem and Zygmund settled how large it is at its largest in 1954. In April
+  2026 Letwin and Sawhney posted a paper on how small it gets. In December Sigurd Høystad registered a Lean
+  development claiming both, and a sharper form of the lower side with an exact constant. The problem site lists the
+  problem as open. No person has put their name to a reading of the Lean statement. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/524
+  posed: "Erdős (1961)"
+  plain: >-
+    For t in (0,1) with binary digits e_k(t), let M_n(t) be the maximum over x in [-1,1] of the absolute value of
+    the sum over k from 1 to n of (-1)^(e_k(t)) x^k. What is the correct order of magnitude of M_n(t) for almost all
+    t? The claimed answer gives both envelopes: the limsup of M_n(t) / sqrt(2 n log log n) is 1, and the liminf of
+    M_n(t) / (sqrt(n) exp(-(3 pi^2/4)^(1/3) (log log n)^(1/3))) is a positive constant, for almost all t.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/524.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 19548ba9ab19cffaead027b3dd0f9e984b90776e, size: 5376, symbol: Erdos524.erdos_524}
+claims:
+  - by: "Sigurd Høystad"
+    ai: "not stated in the part of the repository this register read"
+    submitted: "2026-12-09"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027
+    summary_plain: >-
+      A Lean development of the Salem–Zygmund upper envelope and of a lower envelope with a deterministic positive
+      constant, with a typeset paper in the repository. formal-conjectures stated the problem and linked this entry
+      three days later.
+    artifacts:
+      - {kind: repo, repo: saasom/Erdos524, commit: e8cc36f25e1e074690e341a2b01b7348cf9f2dcf, commit_date: "2026-12-08T21:52:13+01:00", license: "Apache-2.0 by its README; terms not read", lean_files: 120, lakefile: true}
+  - by: "B. Letwin and M. Sawhney"
+    ai: "not stated in the sources this register read"
+    submitted: "2026-04"
+    where: https://arxiv.org/abs/2604.19294
+    summary_plain: >-
+      A paper, "On the maxima of Littlewood polynomials on [-1,1]", giving the lower envelope on a logarithmic scale.
+      It is cited by formal-conjectures; the paper was not reachable from this register and was not read.
+    artifacts:
+      - {kind: url, url: "https://arxiv.org/abs/2604.19294"}
+record:
+  - {dated: "2026-04", text: "Letwin and Sawhney posted their paper, by its arXiv number."}
+  - {dated: "2026-12-09", text: "Høystad's Lean development was registered with the Palomar registry."}
+  - {dated: "2026-12-12", text: "formal-conjectures stated the problem and linked that entry as the formal proof."}
+  - {dated: "2026-12-28", text: "The problem database reads open, with a Lean formalisation recorded."}
+site_status: "listed as open, with a Lean formalisation recorded; not marked accepted by the site"
+extra_gaps:
+  - title: "The formal statement was written after the proof it links, and it fixes what 'order of magnitude' means"
+    spoken: "The problem asks for the correct order of magnitude, which is not a yes or no question. formal-conjectures reads it as two envelopes, an upper one and a lower one with a constant, and stated it that way three days after the Lean development was registered. Whether those two envelopes are what Erdős was asking for is a judgement about the problem, and nobody has made it under their name."
+    what: "a named reader states whether the two envelopes answer the problem as posed, and signs or refuses"
+    who: "a mathematician in probability or harmonic analysis"
+    kind: read
+    expected_signal: "a signed or refused read cycle on the reading of 'order of magnitude'"

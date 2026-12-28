@@ -1,0 +1,60 @@
+name: erdos1033
+label: "Erdős #1033"
+title: "The claimed negative answer to Erdős Problem #1033 (a triangle of large degree sum in a dense graph)"
+area: "Combinatorics: extremal graph theory"
+rests_on: "a construction posted on the problem's forum and written up in a note, a Lean development registered with the Palomar registry, and three further Lean developments of related bounds, all produced with AI by their own accounts"
+short_version: >-
+  Bollobás and Erdős asked how large a degree sum some triangle must have in any graph with more than a quarter of
+  all possible edges, and in particular whether about 1.4641 n is always achievable. A construction posted on the
+  problem's forum in summer 2026 and registered in Lean in November claims it is not: the answer to that particular
+  question is no. Three later Lean developments claim related bounds from both sides. The repositories read here
+  state that no human mathematician has checked their arguments. Estimating the true value is still open. Everything
+  here is open.
+problem:
+  url: https://www.erdosproblems.com/1033
+  posed: "Bollobás and Erdős; see Erdős (1982, 1993)"
+  plain: >-
+    Let h(n) be such that every graph on n vertices with more than n^2/4 edges contains a triangle whose three
+    degrees sum to at least h(n). Is h(n) at least (2(sqrt 3 - 1) - o(1)) n? The claimed answer is no: blow-ups of a
+    small graph give arbitrarily large graphs with more than n^2/4 edges in which every triangle has degree sum at
+    most about 1.464 n, just below 2(sqrt 3 - 1) n.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/1033.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: f78d27b3f6cc7a23c4251ccc23686a39f5aad8c3, size: 6139, symbol: Erdos1033.erdos_1033}
+claims:
+  - by: "contributors to the problem's forum thread, June and July 2026; the author of the Lean development is not named in the sources this register read"
+    ai: "not stated in the sources this register read"
+    submitted: "2026-11-03"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000006
+    summary_plain: >-
+      The main statement. A blow-up of the butterfly graph gives the counterexample; formal-conjectures links this
+      registry entry as the formal proof and cites a written note on the optimisation.
+    notes_plain: "Neither the forum thread, the note nor the registry entry was reachable from this register, so the repository behind the entry is not pinned here."
+    artifacts:
+      - {kind: url, url: "https://www.erdosproblems.com/forum/thread/1033"}
+      - {kind: url, url: "https://woutercvb.github.io/Erdos1033_smalloptimization.pdf"}
+  - by: "the maintainer of github.com/8xp4jtb47i5h/erdos1033-lean, not named in its README"
+    ai: "Claude Opus 5.5 in Claude Code, which produced the Lean code and the witness, by the README; not reviewed line by line by a human, by the same account"
+    submitted: "2026-11-28"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000069
+    summary_plain: >-
+      A variant: Erdős's earlier question whether h(n) is at least 3n/2 fails, shown by an explicit graph on 61
+      vertices found by computer search.
+    artifacts:
+      - {kind: repo, repo: 8xp4jtb47i5h/erdos1033-lean, commit: 84b6097273d609e4f0494b027c95421f7f72f6f2, commit_date: "2026-11-28T12:24:11+01:00", license: "present; terms not read", lean_files: 4, lakefile: true}
+  - by: "the GitHub user ukniusanqian-alt, not otherwise named"
+    ai: "Claude Fable 5.2 in Claude Code, which produced the certificates, the argument and the Lean proof, by the README; no human mathematician has checked the argument, by the same account"
+    submitted: "2026-12-04"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000012
+    summary_plain: >-
+      Variants from the other side: every such graph has a triangle of degree sum at least 7n/5 for n at least 2000,
+      and then more than 4574n/3125 for every n, improving Fan's 1988 bound of 21n/16, with one exact value of h.
+    artifacts:
+      - {kind: repo, repo: ukniusanqian-alt/erdos1033-lower-lean, commit: da7e98e26f7bffa7073453535c5f9fa081cca6b3, commit_date: "2026-12-04T21:21:37+08:00", license: "present; terms not read", lean_files: 9, lakefile: true}
+      - {kind: repo, repo: ukniusanqian-alt/erdos1033-k3-lean, commit: 2a5e6a1a4bb3d09f0391d69136b8e338067bea62, commit_date: "2026-12-19T11:57:23+08:00", license: "present; terms not read", lean_files: 44, lakefile: true}
+record:
+  - {dated: "2026-07", text: "A blow-up construction was posted on the problem's forum over June and July 2026, by formal-conjectures' account."}
+  - {dated: "2026-11-03", text: "A Lean development of the counterexample was registered with the Palomar registry."}
+  - {dated: "2026-11-28", text: "The 61-vertex counterexample to the 3n/2 question was registered."}
+  - {dated: "2026-12-04", text: "The 7n/5 lower bound was registered."}
+  - {dated: "2026-12-11", text: "The 4574n/3125 lower bound was registered; its repository was last changed on 19 December."}
+  - {dated: "2026-12-28", text: "formal-conjectures marks the main statement and its variants solved. The problem database reads open, with a Lean formalisation recorded."}
+site_status: "listed as open, with a Lean formalisation recorded; not marked accepted by the site"

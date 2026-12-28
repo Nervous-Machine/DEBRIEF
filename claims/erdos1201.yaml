@@ -1,0 +1,33 @@
+name: erdos1201
+label: "Erdős #1201"
+title: "The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)"
+area: "Number theory: prime factors of consecutive integers"
+rests_on: "one Lean development by one named person, made with AI assistance and registered with the Palomar registry; no written paper was found"
+short_version: >-
+  Erdős asked whether, for most n, the product of enough consecutive integers starting at n has a prime factor
+  nearly as large as n itself. He wrote that he could prove it with the square root of n. In December 2026 Mira
+  Leung registered a Lean development claiming the full statement. DeepMind's formal-conjectures marks it solved; the
+  problem site lists it as open. No person has put their name to a reading. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/1201
+  posed: "Erdős"
+  plain: >-
+    Write P(m) for the greatest prime divisor of m. Is it true that for every epsilon and eta greater than zero there
+    is a k such that the density of n with P(n(n+1)...(n+k)) > n^(1 - epsilon) is at least 1 - eta? The claimed
+    answer is yes.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/1201.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: b3909b95297eda2a8f1b2bd63a472359bab19ce3, size: 2209, symbol: Erdos1201.erdos_1201}
+claims:
+  - by: "Mira Leung"
+    ai: "Gemini, named in the project's metadata as an agent, with human-directed problem selection, review and clean-room Lean formalisation"
+    submitted: "2026-12-12"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000012
+    summary_plain: >-
+      A Lean development of the statement and of its variant with exponent one half, described by its README as
+      unconditional.
+    notes_plain: "The project is the subdirectory erdos-1201 of the repository; the count of Lean files is for that subdirectory. Fourteen files is small for a statement of this kind, which is a reason to read the statement closely, not a finding."
+    artifacts:
+      - {kind: repo, repo: miraleung/formal-conjectures-proofs, commit: 798fdcdd43327c4e27dc3955d86882a850cde1f6, commit_date: "2026-12-22T00:24:17+00:00", license: "Apache-2.0 by its README; terms not read", lean_files: 14, lakefile: false}
+record:
+  - {dated: "2026-12-12", text: "The Lean development was registered with the Palomar registry."}
+  - {dated: "2026-12-28", text: "formal-conjectures marks the statement and its variant solved, linking that entry. The problem database reads open, with a Lean formalisation recorded."}
+site_status: "listed as open, with a Lean formalisation recorded; not marked accepted by the site"

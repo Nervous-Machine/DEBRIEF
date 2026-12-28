@@ -1,0 +1,44 @@
+name: erdos1139
+label: "Erdős #1139"
+title: "The claimed solution of Erdős Problem #1139 (large gaps between integers with at most two prime factors)"
+area: "Number theory: almost primes"
+rests_on: "a Lean development registered with the Palomar registry whose argument was produced by an AI system with no human author, and an earlier unformalised proof posted on the problem's forum"
+short_version: >-
+  Erdős asked whether the gaps between consecutive integers with at most two prime factors are unbounded when
+  measured against the logarithm of their position. In November 2026 a Lean development was registered claiming they
+  are. Its repository says plainly that no human wrote the mathematical argument. An earlier proof by a different
+  model was posted on the problem's forum in June. The problem site still lists the problem as open. No person has
+  put their name to a reading. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/1139
+  posed: "Erdős"
+  plain: >-
+    Let u_1 < u_2 < ... be the integers with at most two prime factors. Is the limsup of (u_{k+1} - u_k) / log k
+    infinite? The claimed answer is yes.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/1139.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: a8f88e29831d8f6bd622437c04e0a4fa0e6edd6f, size: 1386, symbol: Erdos1139.erdos_1139}
+claims:
+  - by: "the GitHub user BruceLoveLee000, not otherwise named"
+    ai: "one Codex CLI session running GPT-6.2-sol, which found the proof in about 75 minutes without access to the forum or the internet, by the README; comments and README written with Claude; no human wrote the mathematical argument, by the same account"
+    submitted: "2026-11-24"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000011
+    summary_plain: >-
+      A Lean development of the statement as formal-conjectures gives it. The README says the argument was found
+      independently of the forum proof and takes a different route.
+    notes_plain: "The problem is one directory, ErdosProofs/Erdos1139, in a repository of several; the count of Lean files is for the whole repository."
+    artifacts:
+      - {kind: repo, repo: BruceLoveLee000/erdos-lean-proofs, commit: 4193628ebdf0fc7a4085d8e2b434ce261998284c, commit_date: "2026-12-15T14:06:15+08:00", license: "present; terms not read", lean_files: 61, lakefile: true}
+  - by: "a poster on the problem's forum thread, not named in the sources this register read"
+    ai: "GPT Pro, by the account of the repository above"
+    submitted: "2026-06-19"
+    where: https://www.erdosproblems.com/forum/thread/1139
+    summary_plain: >-
+      An earlier written proof, not formalised. The repository above reports that a screening check found no issues
+      with it. The thread was not reachable from this register.
+    artifacts:
+      - {kind: url, url: "https://www.erdosproblems.com/forum/thread/1139"}
+record:
+  - {dated: "2026-06-19", text: "A proof was posted on the problem's forum, by the later repository's account."}
+  - {dated: "2026-11-24", text: "The Lean development was registered with the Palomar registry."}
+  - {dated: "2026-11-27", text: "formal-conjectures marked the statement solved with a formal proof."}
+  - {dated: "2026-12-28", text: "The problem database reads open, with a Lean formalisation recorded."}
+site_status: "listed as open, with a Lean formalisation recorded; not marked accepted by the site"

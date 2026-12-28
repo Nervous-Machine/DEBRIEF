@@ -22,7 +22,7 @@ Nothing is written unless a reading changed. With --write, a change appends:
 Standing (findings) never changes here. --summary writes a markdown note for the pull request.
 Exit code: 0 always on success; the summary's first line says whether anything changed.
 """
-import argparse, datetime, json, os, re, sys, urllib.parse, urllib.request
+import argparse, datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 try:
     import yaml
@@ -40,8 +40,18 @@ def get(url, raw=False):
     tok = os.environ.get("GITHUB_TOKEN")
     if tok and url.startswith("https://api.github.com/"):
         req.add_header("Authorization", f"Bearer {tok}")
-    with urllib.request.urlopen(req, timeout=60) as r:
-        body = r.read().decode("utf-8")
+    # The other registries answer 429 or 5xx now and then, above all when every mission's watch runs in the same
+    # minute. Those are worth waiting out; any other failure is real and stops the run.
+    for wait in (5, 20, 60, None):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                body = r.read().decode("utf-8")
+            break
+        except urllib.error.HTTPError as e:
+            if wait is None or not (e.code == 429 or e.code >= 500): raise
+        except (urllib.error.URLError, TimeoutError):
+            if wait is None: raise
+        time.sleep(wait)
     return body if raw else json.loads(body)
 
 

@@ -1,0 +1,40 @@
+name: erdos742
+label: "Erdős #742"
+title: "The claimed solution of Erdős Problem #742 (the Murty–Simon conjecture on diameter-2-critical graphs)"
+area: "Graph theory: extremal problems"
+rests_on: "an arXiv paper by two named mathematicians and a registered Lean development"
+short_version: >-
+  Murty and Simon conjectured that a graph of diameter two in which removing any edge increases the diameter has at
+  most a quarter of n squared edges. Füredi settled very large n in 1992. In October 2026 Sanjana Das and Jacob Fox
+  posted a paper claiming every n, and a Lean development of the statement is registered with the Palomar registry.
+  DeepMind's formal-conjectures marks it solved. No referee report or named independent reading is on the public
+  record this register could find. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/742
+  posed: "Murty and Simon, and independently Ore and Plesník (1970s); listed by Erdős"
+  plain: >-
+    Let G be a graph on n vertices with diameter 2 such that deleting any edge increases the diameter. Does G have at
+    most the whole part of n squared over 4 edges? The balanced complete bipartite graph reaches that number. Fan
+    checked n up to 24 and n = 26, and Füredi the case of n sufficiently large.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/742.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 17c8f6e8994ecd4c7b19c584b840ee570dd37ace, size: 5531, symbol: Erdos742.erdos_742}
+claims:
+  - by: "Sanjana Das and Jacob Fox"
+    ai: "none stated in the sources this register read"
+    submitted: "2026-10"
+    where: https://arxiv.org/abs/2610.39032
+    summary_plain: >-
+      The paper claims the edge bound for every n, closing the range between the small cases checked by Fan and the
+      large n covered by Füredi. This register has read the paper's title and its citation in formal-conjectures, not
+      the paper; the method is not summarised here.
+    notes_plain: >-
+      A Lean development of the statement is registered as PALOMAR-2026-11-01-000011 and linked from
+      formal-conjectures. This register could not reach the registry to record who wrote it or its commit.
+    artifacts:
+      - {kind: arxiv, id: "2610.39032", title: "A proof of the Murty-Simon conjecture on diameter-2-critical graphs", published: "2026-10", updated: "not read"}
+      - {kind: lean, url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000011"}
+record:
+  - {dated: "2026-10", text: "Das and Fox posted the paper on arXiv."}
+  - {dated: "2026-11-01", text: "A Lean development was registered with the Palomar registry."}
+  - {dated: "2026-11-28", text: "formal-conjectures marked the conjecture solved and linked the registry entry."}
+  - {dated: "2026-12-28", text: "The problem database reads decidable, with Lean, and counts two proof claims. No referee report or named independent reading is on the public record that this register could find."}
+site_status: "listed as decidable, with a Lean formalisation recorded; two proof claims counted; not marked accepted by the site"

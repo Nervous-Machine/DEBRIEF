@@ -1,0 +1,49 @@
+name: abc
+label: "abc conjecture (OpenAI)"
+title: "The claimed proof of the abc conjecture released by OpenAI on 12 December 2026 as a paper and a Lean development"
+area: "Number theory: Diophantine problems"
+rests_on: "a preprint and a Lean development in a public repository"
+short_version: >-
+  The abc conjecture bounds how large c can be, relative to the product of the distinct primes dividing a, b and c, when
+  a + b = c with no common factor. In December 2026 OpenAI released a paper and a Lean development, produced by an
+  unnamed internal model, claiming the conjecture with an explicit bound. Other people have since built claimed
+  solutions of several Erdős problems on top of it. No mathematician has put their name to a reading of the argument or
+  of what the formal statement says. Everything here is open.
+problem:
+  name: "the abc conjecture"
+  url: https://en.wikipedia.org/wiki/Abc_conjecture
+  posed: "Masser and Oesterlé (1985)"
+  plain: >-
+    Take positive whole numbers a, b and c with no common factor and a + b = c. The radical of abc is the product of the
+    distinct primes dividing a, b or c. The conjecture says that for every epsilon above zero there are only finitely many
+    such triples with c larger than the radical raised to the power one plus epsilon.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/Wikipedia/ABC.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 5c7f7f258146e9ada6d122aca58af6ff7611981e, size: 3143, symbol: ABC.abc}
+announcement_plain: >-
+  The claim was released by OpenAI in its public mathematics repository, which describes its manuscripts as raw research
+  data produced by an unnamed internal model, at different stages of checking.
+claims:
+  - by: "OpenAI (an unnamed internal model)"
+    ai: "an unnamed internal OpenAI model"
+    submitted: "2026-12-12"
+    where: https://github.com/openai/math/blob/main/history.md
+    summary_plain: >-
+      The paper gives an explicit upper bound for c divided by the radical to the power one plus epsilon, and for
+      rational epsilon an algorithm for the least such bound. A separate argument claims the conjecture by bounding the
+      number of dyadic ranges of logarithmic height that contain exceptional triples. The explicit bound uses a
+      truncated height inequality from a companion paper on Vojta's conjecture, and the whole family builds on a theory
+      the repository calls arithmetic tensor geometry.
+    notes_plain: >-
+      Third parties who built on the Lean development report that its main statement is word for word the one in
+      formal-conjectures, and that they found it at commit 0a7d702 of the repository. The repository's own notes say
+      some of its unformalized results could have issues, and it withdrew three unrelated papers in October 2026 after
+      a sign error.
+    artifacts:
+      - {kind: repo, repo: openai/math, commit: 0364b3e06d1c3b91010358658966a9ae79491f15, commit_date: "2026-12-26T23:10:00-08:00", license: "Apache-2.0", lean_files: 256817, lakefile: false}
+      - {kind: pdf, url: "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf (1020947 bytes, git blob 9fbc934a8af2529c1290aea23c8103e26763cafd at the pinned commit)"}
+record:
+  - {dated: "2012-08-30", text: "Shinichi Mochizuki released a claimed proof by inter-universal Teichmüller theory; it was published in 2021 and remains disputed, notably by Scholze and Stix."}
+  - {dated: "2026-12-07", text: "Levent Alpöge announced that he and a colleague had used Claude to obtain results on abc and related problems, and shared formal statements in Lean without proofs."}
+  - {dated: "2026-12-12", text: "OpenAI added the paper, dated 11 December, and a Lean development to its public repository, as one of twelve manuscripts released that day."}
+  - {dated: "2026-12-15", text: "Lean developments claiming Erdős Problem 373 without hypotheses, built on OpenAI's abc development, were registered with the Palomar registry by two separate groups."}
+  - {dated: "2026-12-28", text: "formal-conjectures still lists its abc statement as open. No named reading of the paper or of the formal statement is on the public record that this register could find."}
+site_status: "not an Erdős problem; DeepMind formal-conjectures lists the statement as open"

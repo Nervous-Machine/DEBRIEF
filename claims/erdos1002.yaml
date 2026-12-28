@@ -1,0 +1,56 @@
+name: erdos1002
+label: "Erdős #1002"
+title: "The claimed solutions of Erdős Problem #1002 (the limiting distribution of a normalised sawtooth sum)"
+area: "Analysis: Diophantine approximation"
+rests_on: "a manuscript by one named author with a referee report from two named readers, a second independent argument, and two Lean developments"
+short_version: >-
+  Erdős asked whether a certain sum of sawtooth values over multiples of a random number, divided by log n, settles
+  into a limiting distribution. In July 2026 Sangyoon Kwon and, independently, Shouqiao Wang each claimed that it does
+  and that the limit is a Cauchy law. Ibrahim Mian and Shayaan Siddique published a verification report and a referee
+  report on Kwon's manuscript, and later joined him in formalising it. This is one of the few claims with named human
+  readers, though they are no longer independent of it. No signed reading of the formal statement exists. Everything
+  here is open.
+problem:
+  url: https://www.erdosproblems.com/1002
+  posed: "Erdős; Kesten (1960) settled the version with a second random shift"
+  plain: >-
+    For 0 < alpha < 1 let f(alpha, n) be 1/log n times the sum over k from 1 to n of one half minus the fractional
+    part of alpha k. Is there a distribution function g such that the measure of the set of alpha with f(alpha, n) at
+    most c tends to g(c) for every c? The claimed answer is g(c) = 1/2 + (1/pi) arctan(2 pi c).
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/1002.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: ee1a6797192e1f8e9186fdd9b08ac110ecd6c7ea, size: 3283, symbol: Erdos1002.erdos_1002}
+claims:
+  - by: "Sangyoon Kwon; Lean development with Ibrahim Mian and Shayaan Siddique"
+    ai: "not stated in the part of the repository this register read; the manuscript is described as Kwon's sole-authored work"
+    submitted: "2026-07-13"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022
+    summary_plain: >-
+      Kwon's manuscript claims the limit law through the continued fraction expansion and the natural extension of the
+      Gauss map, with a mixing step for a skew product. The Lean development follows the manuscript's structure and
+      was completed on 23 August 2026 by its own account.
+    notes_plain: >-
+      On 1 August 2026 Mian and Siddique published a verification report and a referee report on the manuscript. The
+      repository states that this audit was finished before their collaboration with Kwon began, and that later review
+      is collaborative. The repository also reports a rebuild from source on a fresh machine under two compilers.
+    artifacts:
+      - {kind: zenodo, url: "https://doi.org/10.5281/zenodo.24737691"}
+      - {kind: repo, repo: ronut01/erdos1002-lean, commit: 60c60f2af44d6d57f8ec80889ae834064e0c7b72, commit_date: "2026-12-07T14:21:44+09:00", license: "present; terms not read", lean_files: 156, lakefile: true}
+      - {kind: url, url: "https://github.com/ibrahimmian36/Tesserarius/blob/main/reports/erdos-1002.md"}
+  - by: "Shouqiao Wang"
+    ai: "not stated in the sources this register read"
+    submitted: "2026-07-21"
+    where: https://www.erdosproblems.com/forum/thread/1002/proof-claims
+    summary_plain: >-
+      An independent argument reaching the same Cauchy law by a different route, with its own Lean development added
+      on 24 July 2026, the first formalisation of the result by Kwon's account. Each author has publicly acknowledged
+      the other's independence.
+    artifacts:
+      - {kind: repo, repo: ShouqiaoW/erdos, commit: b43def81f902a087cc0f27cd8a270986a84aa0f5, commit_date: "2026-11-29T21:41:47-08:00", license: "present; terms not read", lean_files: 5492, lakefile: false}
+record:
+  - {dated: "2026-07-13", text: "Kwon posted a link to his proposed solution on the problem's forum, by the forum moderator's later account."}
+  - {dated: "2026-07-21", text: "Wang published an independent argument."}
+  - {dated: "2026-07-24", text: "Wang acknowledged Kwon's earlier date on the forum and added a Lean development."}
+  - {dated: "2026-08-01", text: "Mian and Siddique published a verification report and a referee report on Kwon's manuscript."}
+  - {dated: "2026-08-23", text: "The Lean development of Kwon's argument was completed, by its own account."}
+  - {dated: "2026-12-03", text: "That development was registered with the Palomar registry."}
+  - {dated: "2026-12-28", text: "formal-conjectures marks the statement solved, crediting Kwon and Wang independently. The problem database reads open, with Lean, and counts four proof claims."}
+site_status: "listed as open, with a Lean formalisation recorded; four proof claims counted; not marked accepted by the site"

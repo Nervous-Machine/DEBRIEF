@@ -1,0 +1,57 @@
+name: erdos373
+label: "Erdős #373"
+title: "The claimed solutions of Erdős Problem #373 (factorials that are products of smaller factorials)"
+area: "Number theory: factorials"
+rests_on: "two Lean developments, each built on OpenAI's claimed proof of the abc conjecture"
+short_version: >-
+  Erdős asked for a proof that n! equals a product of smaller factorials in only finitely many non-trivial ways. Luca
+  showed in 2007 that this follows from the abc conjecture. In December 2026, days after OpenAI released a Lean
+  development claiming abc, two groups registered Lean developments joining the two steps. Both say no human
+  mathematician has checked the work. The claim stands or falls with the abc record. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/373
+  posed: "Erdős; see Erdős and Graham (1980)"
+  plain: >-
+    Show that the equation n! = a1! a2! ... ak!, with n - 1 > a1 >= a2 >= ... >= ak >= 2, has only finitely many
+    solutions. Hickerson conjectured that 16! = 14! 5! 2! is the largest; that stronger statement is not claimed here.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/373.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: b6550c7bad8f2418d2897b17b6b15c814ab7d0f2, size: 4298, symbol: Erdos373.erdos_373}
+claims:
+  - by: "Mark Vladimir Prizmic"
+    ai: "Claude (Anthropic), as stated by the claimant; the abc input is from an unnamed OpenAI model"
+    submitted: "2026-12-15"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000022
+    summary_plain: >-
+      The development first derives the finiteness from the statement of abc, following Luca, and then supplies abc
+      from OpenAI's Lean library, of which 585 modules are included. Thirty-six of those files were changed to build
+      on a newer Mathlib, with the changes listed in a patch file; the claimant says the abc statement is unchanged.
+    notes_plain: >-
+      The claimant writes that OpenAI's manuscript has not been refereed, that no human mathematician has reviewed it,
+      and that the Erdős part was written by an AI agent with no line-by-line human review.
+    artifacts:
+      - {kind: repo, repo: markprizmic1-source/erdos373-lean, commit: 95789428061ba23a3fcda5509c0dbede0acbbc17, commit_date: "2026-12-13T03:47:46+07:00", license: "MIT; Apache-2.0 for the included OpenAI files", lean_files: 592, lakefile: true}
+  - by: "Max Guillabert (CRX)"
+    ai: "AI systems in a research process run by CRX, as stated by the claimant; the abc input is from an unnamed OpenAI model"
+    submitted: "2026-12-15"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000036
+    summary_plain: >-
+      The development derives the finiteness from the constant form of abc: a count of powers of two with Stirling's
+      bound limits how far n can be from a1, and abc applied to consecutive pairs then bounds a1. It copies 505 files
+      of OpenAI's library without change.
+    notes_plain: >-
+      The claimant writes that no human mathematician has checked the proof.
+    artifacts:
+      - {kind: repo, repo: max-otc/crx-erdos-373, commit: 4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557, commit_date: "2026-12-13T04:06:43-05:00", license: "Apache-2.0", lean_files: 508, lakefile: true}
+record:
+  - {dated: "2007", text: "Florian Luca published a proof that the abc conjecture implies the finiteness."}
+  - {dated: "2026-12-10", text: "A Lean development of the implication from abc was registered with the Palomar registry and later linked from formal-conjectures as a variant."}
+  - {dated: "2026-12-12", text: "OpenAI released its Lean development claiming the abc conjecture."}
+  - {dated: "2026-12-15", text: "Two Lean developments claiming the problem without hypotheses were registered with the Palomar registry."}
+  - {dated: "2026-12-28", text: "formal-conjectures lists the main statement as open and only the conditional variants as solved. The problem database reads open with no proof claim counted."}
+site_status: "listed as open; no proof claim counted in the problem database"
+extra_gaps:
+  - title: "The claim depends on OpenAI's claimed proof of the abc conjecture"
+    spoken: "Both developments take the abc conjecture from OpenAI's Lean library. Whatever standing that claim reaches is a ceiling for this one."
+    what: "the abc record (DEBRIEF-math-abc) reaches a standing; this gap then cites it"
+    who: "whoever closes the gaps on the abc record"
+    kind: read
+    expected_signal: "a cycle here citing the standing of the abc record"

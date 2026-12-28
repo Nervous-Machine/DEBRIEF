@@ -1,0 +1,59 @@
+name: erdos398
+label: "Erdős #398"
+title: "The claimed solutions of Erdős Problem #398 (the Brocard–Ramanujan problem: factorials one less than a square)"
+area: "Number theory: factorials"
+rests_on: "an arXiv paper and two independent Lean developments, each using a height inequality from OpenAI's December 2026 release"
+short_version: >-
+  Brocard in 1876 and Ramanujan in 1913 asked whether 4, 5 and 7 are the only n for which n! + 1 is a square. In
+  December 2026 Florent Tariolle posted a paper and a Lean development claiming yes, and Alex Berish published an
+  independent Lean development the same week. Both lean on a height inequality from an OpenAI paper released days
+  earlier. DeepMind's formal-conjectures marks the statement solved; the problem site does not. No mathematician has
+  put their name to an independent reading. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/398
+  posed: "Brocard (1876) and Ramanujan (1913); listed by Erdős and Graham"
+  plain: >-
+    Are n = 4, 5 and 7 the only positive whole numbers for which n! + 1 is a perfect square? The three known cases
+    are 25, 121 and 5041. Overholt showed in 1993 that a weak form of the abc conjecture gives finitely many solutions.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/398.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 6f7b94c7b22f95c9eade2123d2682c7cd32caf91, size: 1385, symbol: Erdos398.erdos_398}
+claims:
+  - by: "Florent Tariolle"
+    ai: "not stated in the repository's front page; the key inequality is from an unnamed OpenAI model"
+    submitted: "2026-12-18"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000178
+    summary_plain: >-
+      For a solution with n at least 15 the two halves of the square root's neighbours multiply to n!/4. The argument
+      applies OpenAI's spectral height inequality in two orientations and adds the bounds, which forces n below one
+      million. Every remaining n from 8 up is then excluded by a certificate: a prime congruent to 3 modulo 4 for which
+      n! + 1 is minus a square, checked inside Lean.
+    notes_plain: >-
+      The repository records a rebuild and statement comparison by a third-party site, described there as an
+      AI-assisted review, and a registration with the Palomar registry. An earlier version relied on native_decide; the
+      current one is reported not to.
+    artifacts:
+      - {kind: arxiv, id: "2612.26449", title: "A Lean Proof of the Brocard–Ramanujan Conjecture", published: "2026-12", updated: "2026-12"}
+      - {kind: repo, repo: Tariolle/brocard-ramanujan, commit: 6522ae7557925a0ee732793bb2fca1a327e5e451, commit_date: "2026-12-22T11:03:17+01:00", license: null, lean_files: 13, lakefile: false}
+  - by: "Alex Berish (Azerite Labs)"
+    ai: "not stated in the part of the repository this register read"
+    submitted: "2026-12-18"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000163
+    summary_plain: >-
+      An independent Lean development of the same answer, stated both as the set of n and as the list of pairs. By
+      Tariolle's account it also applies the inequality in both orientations and uses a weight of period twelve to
+      handle primes of small multiplicity.
+    artifacts:
+      - {kind: repo, repo: alex-berish/maths, commit: 514b4ccfcf7a3cea4a4215e80eda21f92a1e76de, commit_date: "2026-12-27T22:34:16+01:00", license: null, lean_files: 907, lakefile: false}
+record:
+  - {dated: "2026-12-14", text: "OpenAI released the paper on absolute spectral height inequalities that both developments use."}
+  - {dated: "2026-12-15", text: "Tariolle's repository reached its first complete version on standard axioms, by its own account; the problem database recorded a Lean formalisation the same day."}
+  - {dated: "2026-12-18", text: "Both developments were registered with the Palomar registry."}
+  - {dated: "2026-12-20", text: "formal-conjectures marked the statement solved, citing Tariolle's paper."}
+  - {dated: "2026-12-28", text: "The problem database reads falsifiable, with Lean, and counts no proof claim. No named independent reading is on the public record that this register could find."}
+site_status: "listed as falsifiable, with a Lean formalisation recorded; not marked accepted by the site"
+extra_gaps:
+  - title: "The claim depends on an unrefereed height inequality from OpenAI's December 2026 release"
+    spoken: "Both developments take a spectral height inequality from OpenAI's Lean library, part of the same family as its claimed proof of the abc conjecture. Nobody has put their name to a reading of that input."
+    what: "a named reading of the height inequality and its Lean statement, or a standing reached on the abc record that covers it"
+    who: "a number theorist; whoever closes the gaps on the abc record"
+    kind: read
+    expected_signal: "a read cycle on the inequality, or a cycle here citing the abc record"

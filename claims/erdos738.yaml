@@ -1,0 +1,57 @@
+name: erdos738
+label: "Erdős #738"
+title: "The claimed solution of Erdős Problem #738 (triangle-free graphs of infinite chromatic number and induced trees), resting on a claimed proof of the Gyárfás–Sumner conjecture"
+area: "Graph theory: chromatic number"
+rests_on: "a Lean certificate released by four named mathematicians without a written proof, and a short Lean bridge by a third party"
+short_version: >-
+  Gyárfás asked whether a triangle-free graph that needs infinitely many colours must contain every tree as an induced
+  subgraph. In December 2026 Hodor, Illingworth, Micek and Steiner released a Lean certificate for the much broader
+  Gyárfás–Sumner conjecture, saying every new idea in it came from language models and that their own written account
+  is still to come. A third party then registered a short Lean bridge from that certificate to this problem. No
+  written proof is public and no mathematician has put their name to a reading. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/738
+  posed: "Gyárfás; listed by Erdős (1981)"
+  plain: >-
+    If a graph has infinite chromatic number and contains no triangle, must it contain every finite tree as an
+    induced subgraph? The Gyárfás–Sumner conjecture is the finite statement behind it: for every tree T and every k,
+    graphs with no induced copy of T and no complete subgraph on k vertices have bounded chromatic number.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/738.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 533232be714c194795178501e8cfbb66ef623c32, size: 2070, symbol: Erdos738.erdos_738}
+claims:
+  - by: "Jędrzej Hodor, Freddie Illingworth, Piotr Micek and Raphael Steiner"
+    ai: "large language models, not named in the repository's front page; the authors say all new ideas in the argument are due to the models"
+    submitted: "2026-12-16"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000053
+    summary_plain: >-
+      The authors say they have worked on the Gyárfás–Sumner conjecture since October 2026 with language models under
+      their high-level guidance. What they have released is a Lean certificate that a formal deduction exists. They
+      commit to digesting it, writing their own account and giving talks. The source manuscript is listed as private.
+    artifacts:
+      - {kind: repo, repo: RaphaelSteiner21/gyarfas-sumner, commit: a6ddb25a09861a21d057407c49386b3de282a165, commit_date: "2026-12-13T21:58:54+01:00", license: "present; terms not read", lean_files: 68, lakefile: true}
+  - by: "Hong Haomiao"
+    ai: "AI agents, not named in the part of the repository this register read; the maintainer directed the work"
+    submitted: "2026-12-19"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000233
+    summary_plain: >-
+      A short Lean development that passes from the finite Gyárfás–Sumner statement to this problem by the de Bruijn–
+      Erdős compactness argument: a graph of infinite chromatic number has finite induced subgraphs needing
+      arbitrarily many colours, these are triangle-free, and so one of them contains the tree.
+    notes_plain: >-
+      The maintainer writes that he relies on the reported mechanical checks, has not independently reviewed the
+      mathematical argument, and does not claim to understand the full argument.
+    artifacts:
+      - {kind: repo, repo: dumbjack/erdos-738-lean, commit: a986378924708f597fe8cacf87d49b0623c2efa6, commit_date: "2026-12-21T09:55:28+00:00", license: "present; terms not read", lean_files: 4, lakefile: true}
+record:
+  - {dated: "2026-12-13", text: "The certificate repository of Hodor, Illingworth, Micek and Steiner reached its current commit."}
+  - {dated: "2026-12-16", text: "The certificate was registered with the Palomar registry."}
+  - {dated: "2026-12-19", text: "Hong Haomiao's bridge to this problem was registered with the Palomar registry."}
+  - {dated: "2026-12-27", text: "The problem database recorded a Lean formalisation; its status reads open, with Lean."}
+  - {dated: "2026-12-28", text: "formal-conjectures marks the statement solved and links the bridge. No written proof and no named reading is on the public record that this register could find."}
+site_status: "listed as open, with a Lean formalisation recorded; no proof claim counted"
+extra_gaps:
+  - title: "There is no written proof of the Gyárfás–Sumner conjecture to read"
+    spoken: "The four authors have released a Lean certificate only, and say their own written account is in preparation. Until it exists, a mathematician can read what the formal statement says but not why it holds."
+    what: "the authors' written exposition, recorded by date when it is made public"
+    who: "Hodor, Illingworth, Micek and Steiner"
+    kind: measurement
+    expected_signal: "a dated public write-up, which opens the reading gap in full"

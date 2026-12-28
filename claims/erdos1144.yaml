@@ -1,0 +1,46 @@
+name: erdos1144
+label: "Erdős #1144"
+title: "The claimed solution of Erdős Problem #1144 (large positive fluctuations of a random completely multiplicative function)"
+area: "Number theory: probability"
+rests_on: "an arXiv paper by two named authors and a Lean development"
+short_version: >-
+  Give every prime an independent fair sign and extend multiplicatively to all whole numbers. Erdős asked whether the
+  partial sums, divided by the square root of their length, are almost surely unbounded above. In September 2026 Gou
+  and Xu posted a paper claiming yes, and Sigurd Høystad published a Lean development the same month, registered in
+  December. DeepMind's formal-conjectures marks it solved. No referee report or named independent reading is on the
+  public record this register could find. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/1144
+  posed: "Erdős; related to Problem 520"
+  plain: >-
+    Let f be a random completely multiplicative function, with f(p) equal to +1 or -1 independently and with equal
+    chance for each prime p. Is it true that, with probability 1, the upper limit of the sum of f(m) for m up to N,
+    divided by the square root of N, is infinite? Atherfold gave an almost sure upper bound of the square root of N
+    times a power of log N.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/1144.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 59a0aa9fb28bc97bbafa3218185ab0f27b8faf36, size: 3743, symbol: Erdos1144.erdos_1144}
+claims:
+  - by: "H. Gou and M. W. Xu"
+    ai: "none stated in the sources this register read"
+    submitted: "2026-09"
+    where: https://arxiv.org/abs/2609.12940
+    summary_plain: >-
+      The paper claims, as its first main result, that the upper limit is infinite almost surely for independent
+      uniform signs on the primes extended completely multiplicatively. This register has read the paper's title and
+      its citation in formal-conjectures, not the paper.
+    artifacts:
+      - {kind: arxiv, id: "2609.12940", title: "Large fluctuations of extended Rademacher random multiplicative functions", published: "2026-09", updated: "not read"}
+  - by: "Sigurd Høystad"
+    ai: "not stated in the part of the repository this register read"
+    submitted: "2026-12-19"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000057
+    summary_plain: >-
+      A Lean development of the statement on any probability space, with a single comparison target and a statement
+      file that uses Mathlib only. The repository describes itself as a port of a development from September 2026 and
+      includes a guide to reading the statement, noting that it is the positive excursions that matter.
+    artifacts:
+      - {kind: repo, repo: saasom/Erdos1144, commit: 697b6acea81a61f4016ae817c339863d94ffb0a2, commit_date: "2026-12-15T10:38:50+01:00", license: "present; terms not read", lean_files: 479, lakefile: true}
+record:
+  - {dated: "2026-09", text: "Gou and Xu posted the paper on arXiv; Høystad's Lean development dates from the same month by its own account."}
+  - {dated: "2026-12-19", text: "The Lean development was registered with the Palomar registry; the problem database recorded a Lean formalisation the same day."}
+  - {dated: "2026-12-28", text: "formal-conjectures marks the statement solved, crediting Gou and Xu. The problem database reads open, with Lean, and counts two proof claims. No referee report or named independent reading is on the public record that this register could find."}
+site_status: "listed as open, with a Lean formalisation recorded; two proof claims counted; not marked accepted by the site"

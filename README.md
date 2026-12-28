@@ -32,7 +32,7 @@ pins a protocol version and calls this repository's workflow to validate on ever
 
 ## Automation
 
-The register keeps itself current from public sources. Every change arrives as a pull request for a maintainer to merge.
+The register keeps itself current from public sources. Every change arrives as a pull request. The ones a machine writes from public sources (the daily watch of other registries, the board refresh) are validated and merged by the same run. Contributions from people, such as a read, a rerun or a new claim, wait for a maintainer to merge.
 
 | when | what | where |
 |---|---|---|

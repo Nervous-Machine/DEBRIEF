@@ -12,8 +12,9 @@
 #
 # It reads the Palomar registry, DeepMind formal-conjectures and the erdosproblems.com database for this claim
 # (tools/watch_external.py). If a reading changed, it appends the dated cycles, re-renders SCORECARD.md and ASKS.md,
-# validates the ledger, and opens (or updates) one pull request for a maintainer to merge. Nothing lands on main
-# without a merge. No change, no pull request.
+# validates the ledger, opens (or updates) one pull request and merges it. The pull request is the record of what
+# changed and why; it does not wait for a person. Contributions from people (issue forms, reads, reruns) are not
+# merged this way. No change, no pull request.
 name: DEBRIEF watch other registries
 on:
   workflow_call:
@@ -55,6 +56,7 @@ jobs:
           python3 .debrief-protocol/tools/render.py "${{ inputs.ledger }}" --asks ASKS.md
           python3 .debrief-protocol/tools/validate.py "${{ inputs.ledger }}" --repo .
       - name: Open or update the pull request
+        id: pr
         if: steps.watch.outputs.changed == 'true'
         uses: peter-evans/create-pull-request@v6
         with:
@@ -66,3 +68,13 @@ jobs:
             ledger/
             SCORECARD.md
             ASKS.md
+      - name: Merge it
+        # Machine-made pull requests do not wait for a person. This one was validated in the step above; a pull request
+        # that cannot be merged (a conflict, a protection rule) is left open and the run says so.
+        if: steps.pr.outputs.pull-request-number
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.pr.outputs.pull-request-number }}
+        run: |
+          if [ "$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json changedFiles -q .changedFiles)" = 0 ]; then echo "nothing to merge"; exit 0; fi
+          gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --squash --delete-branch || { echo "::error::pull request #$PR could not be merged and is left open"; exit 1; }

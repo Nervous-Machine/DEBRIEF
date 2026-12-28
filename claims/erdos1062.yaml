@@ -1,0 +1,43 @@
+name: erdos1062
+label: "Erdős #1062"
+title: "The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)"
+area: "Number theory: divisibility in sets of integers"
+rests_on: "one Lean development by one named person, made with AI assistance and registered with the Palomar registry; no written paper was found"
+short_version: >-
+  Call a set of positive integers fork-free if no member divides two other members. Erdős asked how large such a set
+  inside 1 to n can be, and whether its largest size divided by n tends to a limit that is irrational. In December
+  2026 Mira Leung registered a Lean development claiming the limit exists and is irrational, by way of an exact
+  formula for the largest size. The first part of the problem, how large the set can be, is not formalised. No
+  person has put their name to a reading. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/1062
+  posed: "Erdős; Lebensold gave bounds between 0.6725 n and 0.6736 n"
+  plain: >-
+    Let f(n) be the largest size of a subset of {1, ..., n} in which no element divides two distinct other elements.
+    How large can f(n) be? Does f(n)/n tend to a limit, and is the limit irrational? The claim covers the second
+    question: the limit exists and is irrational.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/1062.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: e77bdc9905e65e2c3d2946846c5d484d54536e08, size: 3083, symbol: Erdos1062.erdos_1062.parts.ii}
+claims:
+  - by: "Mira Leung"
+    ai: "Gemini, named in the project's metadata as an AI coding agent, with human-directed problem selection, review and verification"
+    submitted: "2026-12-11"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000004
+    summary_plain: >-
+      By its README the development proves an exact formula for f(n) through an upper bound over a grid of powers of
+      2 and 3 and a matching construction, computes the limiting density, and then proves that density irrational
+      through a long chain of Diophantine approximation, with files named for Roth and for a subspace theorem.
+    notes_plain: "The project is the subdirectory erdos-1062 of the repository; the count of Lean files is for that subdirectory, and it is by far the largest of this person's three projects on this board."
+    artifacts:
+      - {kind: repo, repo: miraleung/formal-conjectures-proofs, commit: 798fdcdd43327c4e27dc3955d86882a850cde1f6, commit_date: "2026-12-22T00:24:17+00:00", license: "Apache-2.0 by its README; terms not read", lean_files: 257, lakefile: false}
+record:
+  - {dated: "2026-12-11", text: "The Lean development was registered with the Palomar registry."}
+  - {dated: "2026-12-18", text: "formal-conjectures linked it as the formal proof of the second part."}
+  - {dated: "2026-12-28", text: "The problem database reads open, with a Lean formalisation recorded. formal-conjectures carries a note that the first part is still to be stated."}
+site_status: "listed as open, with a Lean formalisation recorded; not marked accepted by the site"
+extra_gaps:
+  - title: "Only the second of the problem's two questions is formalised and claimed"
+    spoken: "The problem asks how large a fork-free set can be and whether the density is irrational. formal-conjectures states only the second and leaves a note that the first is to be added. The development claims an exact formula for the size, which may answer the first as well, but nobody has said so under their name."
+    what: "a named reader states whether the claimed exact formula answers the problem's first question as posed, and whether the second part is the whole of what Erdős asked there"
+    who: "a mathematician in combinatorial number theory"
+    kind: read
+    expected_signal: "a signed or refused read cycle on the scope of the claim"

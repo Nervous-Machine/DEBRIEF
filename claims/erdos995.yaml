@@ -1,0 +1,48 @@
+name: erdos995
+label: "Erdős #995"
+title: "The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)"
+area: "Analysis: lacunary sequences and metric number theory"
+rests_on: "two Lean developments by two different people, each registered with the Palomar registry, one with a written account"
+short_version: >-
+  Erdős asked whether sums of a mean-zero square-integrable function along a rapidly growing sequence of multiples of
+  a random number always stay below N times the square root of log log N. In December 2026 Sigurd Høystad and,
+  separately, Mira Leung each registered a Lean development claiming the answer is no. DeepMind's formal-conjectures
+  now marks the statement solved; the problem site still lists it as open. No person has put their name to a
+  reading of either. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/995
+  posed: "Erdős (1949)"
+  plain: >-
+    Let n_1 < n_2 < ... be a lacunary sequence of integers and f a square-integrable function on [0,1] with mean
+    zero. Is the sum over k up to N of f at the fractional part of alpha n_k always o(N sqrt(log log N)) for almost
+    all alpha? The claimed answer is no: there is a lacunary sequence and such an f for which the bound fails on a
+    set of alpha of positive measure.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/995.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 73c4345837767261524109f07ed798fc8021ee92, size: 3725, symbol: Erdos995.erdos_995}
+claims:
+  - by: "Sigurd Høystad"
+    ai: "not stated in the part of the repository this register read"
+    submitted: "2026-12-09"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007
+    summary_plain: >-
+      A Lean development of the negative answer, described by its README as Mathlib-only and aligned with the
+      formal-conjectures statement, with a typeset written account in the repository. The README says the
+      construction adapts a repeated-spike construction it attributes to Ho.
+    artifacts:
+      - {kind: repo, repo: saasom/Erdos995, commit: 7754f40734a437cc0e9e5967461ae979c48ad9ef, commit_date: "2026-12-08T17:47:30+01:00", license: "Apache-2.0 by its citation file; terms not read", lean_files: 9, lakefile: true}
+  - by: "Mira Leung"
+    ai: "Gemini, named in the project's metadata as an agent in an AI-assisted Lean workflow"
+    submitted: "2026-12-12"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000011
+    summary_plain: >-
+      A second Lean development of the same negative answer, one project inside a repository of many. By its README
+      it builds a lacunary sequence of powers of two and a mean-zero periodic function for which the normalised sums
+      are unbounded on a set of measure at least one half.
+    notes_plain: "The project is the subdirectory erdos-995 of the repository; the count of Lean files is for that subdirectory."
+    artifacts:
+      - {kind: repo, repo: miraleung/formal-conjectures-proofs, commit: 798fdcdd43327c4e27dc3955d86882a850cde1f6, commit_date: "2026-12-22T00:24:17+00:00", license: "Apache-2.0 by its README; terms not read", lean_files: 11, lakefile: false}
+record:
+  - {dated: "2026-12-09", text: "Høystad's development was registered with the Palomar registry."}
+  - {dated: "2026-12-12", text: "Leung's development was registered with the Palomar registry."}
+  - {dated: "2026-12-13", text: "formal-conjectures marked the statement solved, as disproved, linking Høystad's entry."}
+  - {dated: "2026-12-28", text: "The problem database reads open, with a Lean formalisation recorded. Neither registry entry was reachable from this register; both are known from DEBRIEF's weekly triage and the repositories."}
+site_status: "listed as open, with a Lean formalisation recorded; not marked accepted by the site"

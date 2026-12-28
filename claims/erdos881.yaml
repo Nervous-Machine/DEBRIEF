@@ -1,0 +1,51 @@
+name: erdos881
+label: "Erdős #881"
+title: "The claimed negative answer to Erdős Problem #881 (removing an infinite set from a minimal additive basis)"
+area: "Number theory: additive bases"
+rests_on: "an arXiv paper by two named authors and a Lean development"
+short_version: >-
+  Erdős asked whether every minimal additive basis of order k has an infinite subset whose removal leaves a basis of
+  order k + 1. In December 2026 Max Guillabert and C. Camelo posted a paper and a Lean development claiming a
+  counterexample at order 17. The construction was found by AI systems; Camelo, a co-author, checked an earlier note
+  and the Lean files by hand. The formal statement uses a convention for bases that differs from the problem site's
+  unless zero is in the set. No independent mathematician has put their name to a reading. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/881
+  posed: "Erdős"
+  plain: >-
+    Let A be a set of whole numbers that is an additive basis of order k, and minimal in the sense that removing any
+    infinite subset leaves a set that is no longer a basis of order k. Must there be an infinite subset B of A such
+    that A without B is a basis of order k + 1?
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/881.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 6dcf353e5f4eafc3938dbedbb09c1f453cb7dbb4, size: 3596, symbol: Erdos881.erdos_881}
+claims:
+  - by: "Max Guillabert (CRX) and C. Camelo (University of Warwick)"
+    ai: "Claude models (Anthropic), as stated by the claimants"
+    submitted: "2026-12-03"
+    where: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000121
+    summary_plain: >-
+      The claim is a set containing zero that is a basis of order 17 such that removing any infinite subset never
+      leaves a basis of order 18. The Lean development covers order 17. The paper extends the answer to every order
+      from 18 up by a dilation of the example; that extension is on paper, with two checks the claimants call
+      independent.
+    notes_plain: >-
+      The claimants state that the construction, the argument and the Lean code were found and written by AI systems,
+      and that Camelo checked an earlier note and the Lean files by hand on 3 December 2026. They also record an
+      earlier forum post claiming a negative answer for every order from 2, which replies found to have gaps and which
+      a later result at order 2 contradicts.
+    artifacts:
+      - {kind: arxiv, id: "2612.07791", title: "Erdős Problem #881 has a negative answer at order 17", published: "2026-12", updated: "not read"}
+      - {kind: repo, repo: max-otc/crx-erdos-881, commit: bd6644769b5e3418aa46d217088dfafccaaa08f7, commit_date: "2026-12-07T12:45:56-05:00", license: "present; terms not read", lean_files: 24, lakefile: true}
+record:
+  - {dated: "2026-11-08", text: "A Lean development of the positive answer at order 2 was contributed to formal-conjectures, by the claimants' account."}
+  - {dated: "2026-12-03", text: "The Lean development of the counterexample was registered with the Palomar registry; Camelo's hand check is dated the same day."}
+  - {dated: "2026-12-04", text: "The paper is dated; formal-conjectures marked the statement as disproved with a formal proof link."}
+  - {dated: "2026-12-07", text: "The claimants added the extension to every order from 18 up, as a paper argument."}
+  - {dated: "2026-12-28", text: "The problem database reads open, with Lean, and counts no proof claim. No independent named reading is on the public record that this register could find."}
+site_status: "listed as open, with a Lean formalisation recorded; no proof claim counted"
+extra_gaps:
+  - title: "The formal statement reads a basis as sums of exactly k elements; the problem site reads at most k"
+    spoken: "formal-conjectures notes that its definition asks for sums of exactly k elements, while the problem site's definition allows at most k. The two agree when zero is in the set and can differ otherwise. The claimed example contains zero, but whether a negative answer under one reading is a negative answer to the problem as posed is for a person to say."
+    what: "a named reader states whether the counterexample answers the problem under the site's definition as well, and signs or refuses"
+    who: "a mathematician in additive number theory"
+    kind: read
+    expected_signal: "a signed or refused read cycle on this difference"

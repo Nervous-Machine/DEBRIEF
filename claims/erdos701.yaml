@@ -1,0 +1,41 @@
+name: erdos701
+label: "Erdős #701"
+title: "The claimed solution of Erdős Problem #701 (Chvátal's conjecture on intersecting subfamilies of a downward-closed family)"
+area: "Combinatorics: intersecting families"
+rests_on: "an arXiv paper by three named authors and two registered Lean developments"
+short_version: >-
+  Chvátal conjectured in 1974 that in any family of sets closed under taking subsets, the largest intersecting
+  subfamily is no bigger than the family of all members containing one well-chosen element. In September 2026 Chang,
+  Liu and Liu posted a paper claiming it through a sharp correlation inequality, and two Lean developments are
+  registered. DeepMind's formal-conjectures marks it solved. No referee report or named independent reading is on the
+  public record this register could find. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/701
+  posed: "Chvátal (1974); listed by Erdős"
+  plain: >-
+    Let F be a family of finite sets such that every subset of a member is a member. Is there an element x such that
+    every subfamily of F in which any two sets meet has at most as many sets as there are members of F containing x?
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/701.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: 44d43e733e1d427b3411b9270d6009f9c68fb89a, size: 1856, symbol: Erdos701.erdos_701}
+claims:
+  - by: "F. Chang, H. Liu and M. Liu"
+    ai: "none stated in the sources this register read"
+    submitted: "2026-09"
+    where: https://arxiv.org/abs/2609.19123
+    summary_plain: >-
+      The paper claims the conjecture by way of a sharp correlation inequality. This register has read the paper's
+      title and its citation in formal-conjectures, not the paper; the method is not summarised beyond that.
+    notes_plain: >-
+      Two Lean developments are registered, PALOMAR-2026-09-17-000004 and PALOMAR-2026-12-22-000050, and both are
+      linked from formal-conjectures. This register could not reach the registry to record who wrote them or their
+      commits.
+    artifacts:
+      - {kind: arxiv, id: "2609.19123", title: "A proof of Chvátal's conjecture via a sharp correlation inequality", published: "2026-09", updated: "not read"}
+      - {kind: lean, url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-17-000004"}
+      - {kind: lean, url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000050"}
+record:
+  - {dated: "2026-09", text: "Chang, Liu and Liu posted the paper on arXiv."}
+  - {dated: "2026-09-17", text: "A first Lean development was registered with the Palomar registry."}
+  - {dated: "2026-11-29", text: "formal-conjectures marked the statement solved with a formal proof link."}
+  - {dated: "2026-12-22", text: "A second Lean development was registered with the Palomar registry."}
+  - {dated: "2026-12-28", text: "The problem database reads falsifiable, with Lean, and counts one proof claim. No referee report or named independent reading is on the public record that this register could find."}
+site_status: "listed as falsifiable, with a Lean formalisation recorded; one proof claim counted; not marked accepted by the site"

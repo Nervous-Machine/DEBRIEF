@@ -1,0 +1,41 @@
+name: erdos3
+label: "Erdős #3"
+title: "The claimed solution of Erdős Problem #3 (sets with divergent reciprocal sum contain arbitrarily long arithmetic progressions)"
+area: "Number theory: arithmetic progressions"
+rests_on: "a preprint and a Lean development in a public repository"
+short_version: >-
+  Erdős conjectured that any set of whole numbers whose reciprocals sum to infinity contains arithmetic progressions of
+  every length, and offered 5000 dollars for it. In September 2026 OpenAI released a paper and a Lean development, from
+  an unnamed internal model, claiming bounds strong enough to give the conjecture. DeepMind's formal-conjectures marks
+  the statement solved and links the Lean file; the problem site still lists it as open. No mathematician has put their
+  name to a reading. Everything here is open.
+problem:
+  url: https://www.erdosproblems.com/3
+  posed: "Erdős and Turán; a 5000 dollar prize problem"
+  plain: >-
+    Let A be a set of positive whole numbers such that the sum of 1/n over n in A is infinite. Must A contain
+    arithmetic progressions of every finite length? The case of primes is the Green–Tao result, and the case of
+    length three follows from the bounds of Bloom and Sisask and of Kelley and Meka.
+  formal_statement: {repo: google-deepmind/formal-conjectures, path: FormalConjectures/ErdosProblems/3.lean, commit: 017f9f77ee753c7a00de0171c9f73a19832b4e89, blob_sha: cc25e92a595e910bd941f344443f118e79fdbd7e, size: 4681, symbol: Erdos3.erdos_3}
+claims:
+  - by: "OpenAI (an unnamed internal model)"
+    ai: "an unnamed internal OpenAI model"
+    submitted: "2026-09-23"
+    where: https://github.com/openai/math/blob/main/CONTENTS.md
+    summary_plain: >-
+      The paper, titled Quasipolynomial Bounds for Arithmetic Progressions, claims an upper bound on the size of sets
+      without progressions of a given length that is strong enough to force progressions of every length in any set
+      with divergent reciprocal sum. The repository publishes an abridged summary of the model's reasoning for this
+      result.
+    notes_plain: >-
+      formal-conjectures links the Lean file OAI/Combinatorics/Progressions/Results/Conclusions.lean at commit
+      adc7f1241b42e322a6451854ab7e4b4c146bf78a of the repository; the pin below is the repository head this register
+      read.
+    artifacts:
+      - {kind: repo, repo: openai/math, commit: 0364b3e06d1c3b91010358658966a9ae79491f15, commit_date: "2026-12-26T23:10:00-08:00", license: "Apache-2.0", lean_files: 256817, lakefile: false}
+      - {kind: pdf, url: "https://github.com/openai/math/blob/main/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf (1510724 bytes, git blob 491c9cdcb1ba3c9aa4e8054bd43fdbcf1e276d87 at the pinned commit)"}
+record:
+  - {dated: "2026-09-23", text: "OpenAI released the paper in its public mathematics repository."}
+  - {dated: "2026-10-16", text: "The problem database recorded a Lean formalisation for the problem; its status reads open, with Lean."}
+  - {dated: "2026-12-28", text: "formal-conjectures marks the main statement solved with a link to OpenAI's Lean file. The problem database still reads open and lists no proof claim in its count. No named reading is on the public record that this register could find."}
+site_status: "listed as open, with a Lean formalisation recorded; not marked accepted by the site"

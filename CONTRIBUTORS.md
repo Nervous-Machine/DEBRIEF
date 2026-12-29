@@ -17,6 +17,9 @@ The Palomar registry registered Rahil Banthia's formalisation (anotb/power-facto
 **20 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
 The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
 
+**20 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
 **20 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #943 (how many ways a number is a sum of two powerful numbers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943)  
 The Palomar registry registered Adam Haytoumi's formalisation (ahaytoumi97/erdos-943-seven-eighteenths) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943/blob/main/SCORECARD.md)
 
@@ -68,6 +71,21 @@ The Palomar registry registered Mira Leung's formalisation (miraleung/formal-con
 **12 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
 The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
 
+**12 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**12 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
 **12 December 2026** · Reran the checks independently · [The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995)  
 The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos995/blob/main/SCORECARD.md)
 
@@ -85,6 +103,9 @@ The Palomar registry registered Mira Leung's formalisation (miraleung/formal-con
 
 **11 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
 The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**11 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
 
 **11 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #943 (how many ways a number is a sum of two powerful numbers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943)  
 The Palomar registry registered Adam Haytoumi's formalisation (ahaytoumi97/erdos-943-seven-eighteenths) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos943/blob/main/SCORECARD.md)
@@ -115,6 +136,30 @@ The Palomar registry registered Mira Leung's formalisation (miraleung/formal-con
 
 **10 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
 The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**10 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
 
 **10 December 2026** · Reran the checks independently · [The claimed solutions of Erdős Problem #373 (factorials that are products of smaller factorials)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373)  
 The Palomar registry registered Mark Vladimir Prizmic's formalisation (markprizmic1-source/erdos373-abc-lean) after replaying its proof through independent kernels; a language model judged the statement. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos373/blob/main/SCORECARD.md)
@@ -172,6 +217,36 @@ The Palomar registry registered Mira Leung's formalisation (miraleung/formal-con
 
 **9 December 2026** · Reran the checks independently · [The claimed solution of the second part of Erdős Problem #1062 (the density of fork-free sets is irrational)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062)  
 The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1062/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
+
+**9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #1201 (the largest prime factor of a product of consecutive integers)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201)  
+The Palomar registry registered Mira Leung's formalisation (miraleung/formal-conjectures-proofs) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos1201/blob/main/SCORECARD.md)
 
 **9 December 2026** · Reran the checks independently · [The claimed solution of Erdős Problem #524 (the size of a random-sign polynomial on the interval from -1 to 1)](https://github.com/Nervous-Machine/DEBRIEF-math-erdos524)  
 The Palomar registry registered Sigurd Høystad's formalisation (saasom/Erdos524) after replaying its proof through independent kernels; a language model judged the statement. Closed: The Lean development has not been built or kernel-checked by anyone outside the claimant. [Record](https://github.com/Nervous-Machine/DEBRIEF-math-erdos524/blob/main/SCORECARD.md)

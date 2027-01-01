@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2027-01-01",
  "stages": [
   "Registered",
   "Checks rerun",
@@ -2623,12 +2623,12 @@
      {
       "name": "DeepMind formal-conjectures",
       "status": "solved, proof linked",
-      "url": "https://github.com/google-deepmind/formal-conjectures/blob/81b9ece3370fcb843744d41c74fa69ae8a125ac4/FormalConjectures/ErdosProblems/373.lean",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/41890f07de2bce4e10139eb2ad7cc8d9a7ef1e7a/FormalConjectures/ErdosProblems/373.lean",
       "dim": false
      },
      {
       "name": "erdosproblems.com",
-      "status": "open",
+      "status": "open (Lean)",
       "url": "https://www.erdosproblems.com/"
      }
     ],
@@ -2732,7 +2732,7 @@
         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
        }
       ],
-      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-29",
+      "searched": "data.palomar-registry.org by problem number and pinned repositories, 2027-01-01",
       "id": "PALOMAR-2026-12-10-000029",
       "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000029",
       "repository": "markprizmic1-source/erdos373-abc-lean",
@@ -2741,15 +2741,15 @@
      "formal_conjectures": {
       "main_statement": "solved",
       "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000022",
-      "url": "https://github.com/google-deepmind/formal-conjectures/blob/81b9ece3370fcb843744d41c74fa69ae8a125ac4/FormalConjectures/ErdosProblems/373.lean",
-      "commit": "81b9ece3370fcb843744d41c74fa69ae8a125ac4"
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/41890f07de2bce4e10139eb2ad7cc8d9a7ef1e7a/FormalConjectures/ErdosProblems/373.lean",
+      "commit": "41890f07de2bce4e10139eb2ad7cc8d9a7ef1e7a"
      },
      "erdosproblems": {
-      "state": "open",
-      "source": "https://github.com/teorth/erdosproblems/blob/073bfd0c6221723d7a54c361f07ce0b8e32ec97c/data/problems.yaml",
-      "commit": "073bfd0c6221723d7a54c361f07ce0b8e32ec97c"
+      "state": "open (Lean)",
+      "source": "https://github.com/teorth/erdosproblems/blob/5a3e654740a8b144f19d5495d600b119be7d1d94/data/problems.yaml",
+      "commit": "5a3e654740a8b144f19d5495d600b119be7d1d94"
      },
-     "dated": "2026-12-29"
+     "dated": "2027-01-01"
     },
     "application": "none",
     "notes": 0
@@ -2775,8 +2775,8 @@
     }
    ],
    "cycles": 5,
-   "last": "2026-12-29",
-   "last_text": "29 Dec 2026",
+   "last": "2027-01-01",
+   "last_text": "1 Jan 2027",
    "related_display": [
     {
      "label": "Erdős #881",
